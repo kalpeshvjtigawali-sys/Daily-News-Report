@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily News Updates — Solar &amp; Renewable Energy India | Sunday, 06 December 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --em-yellow:    #FFDD00;
+    --em-yellow-lt: #FFF9CC;
+    --em-yellow-dk: #F5C800;
+    --em-blue:      #243B7F;
+    --em-blue-mid:  #1A3070;
+    --em-blue-dk:   #152560;
+    --em-orange:    #EA7437;
+    --em-orange-dk: #DA7527;
+    --em-white:     #FFFFFF;
+    --em-off-white: #FAFAFA;
+    --em-light:     #F3F3F3;
+    --em-border:    #E2E2E2;
+    --em-text-dk:   #1A1A2E;
+    --em-text-mid:  #3A4A6B;
+    --em-text-lt:   #6B7A9B;
+    --em-green:     #1B7A45;
+    --em-green-bg:  #E8F5EE;
+    --em-red:       #B22222;
+    --em-red-bg:    #FAEAEA;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10pt;
+    background: #E8E8E8;
+    color: var(--em-text-dk);
+    line-height: 1.55;
+    padding: 24px 20px;
+  }
+  .page { max-width: 980px; margin: 0 auto; }
+
+  /* ── HEADER ── */
+  .header { border-radius: 10px 10px 0 0; overflow: hidden; }
+  .header-top {
+    background: var(--em-blue);
+    padding: 18px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand-name { font-size: 24pt; font-weight: 900; font-style: italic; color: var(--em-yellow); letter-spacing: -0.5px; line-height: 1; }
+  .brand-sub  { font-size: 8.5pt; font-weight: 600; color: rgba(255,255,255,0.55); letter-spacing: 2px; text-transform: uppercase; margin-top: 3px; }
+  .header-meta   { text-align: right; }
+  .meta-date     { color: var(--em-yellow); font-size: 9pt; font-weight: 700; letter-spacing: 1px; }
+  .meta-edition  { color: rgba(255,255,255,0.45); font-size: 8pt; margin-top: 3px; }
+  .header-yellow {
+    background: var(--em-yellow);
+    padding: 12px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .hy-tagline  { font-size: 10.5pt; font-weight: 800; color: var(--em-blue); letter-spacing: 0.2px; }
+  .hy-tagline em { color: var(--em-orange-dk); font-style: normal; }
+  .hy-coverage { font-size: 8pt; font-weight: 600; color: var(--em-blue-mid); opacity: 0.75; }
+
+  /* ── EXEC SUMMARY ── */
+  .exec-wrap {
+    background: var(--em-blue);
+    padding: 20px 32px;
+    border-left: 5px solid var(--em-yellow);
+    border-right: 5px solid var(--em-yellow);
+  }
+  .exec-label { font-size: 7.5pt; font-weight: 800; color: var(--em-yellow); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
+  .exec-grid  { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .exec-item  {
+    background: rgba(255,221,0,0.07);
+    border: 1px solid rgba(255,221,0,0.2);
+    border-left: 4px solid var(--em-yellow);
+    border-radius: 6px;
+    padding: 11px 14px;
+    color: rgba(255,255,255,0.88);
+    font-size: 9pt; line-height: 1.5;
+  }
+  .exec-item strong { display: block; color: var(--em-yellow); font-size: 8.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 4px; }
+
+  /* ── SIGNALS BAR ── */
+  .signals {
+    background: var(--em-yellow);
+    padding: 10px 32px;
+    display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
+    border-left: 5px solid var(--em-yellow);
+    border-right: 5px solid var(--em-yellow);
+    border-bottom: 3px solid var(--em-blue);
+  }
+  .sig-label { font-size: 7.5pt; font-weight: 800; color: var(--em-blue); text-transform: uppercase; letter-spacing: 1px; white-space: nowrap; margin-right: 4px; }
+  .chip { display: inline-flex; align-items: center; gap: 4px; font-size: 7.5pt; font-weight: 700; padding: 3px 10px; border-radius: 20px; letter-spacing: 0.2px; }
+  .chip-blue   { background: var(--em-blue);      color: var(--em-yellow); }
+  .chip-orange { background: var(--em-orange-dk); color: #fff; }
+  .chip-green  { background: var(--em-green);     color: #fff; }
+  .chip-red    { background: var(--em-red);       color: #fff; }
+
+  /* ── SECTION ── */
+  .section { margin-top: 18px; }
+  .section-hdr {
+    background: var(--em-blue);
+    padding: 11px 32px;
+    border-radius: 8px 8px 0 0;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .section-icon  { font-size: 14pt; }
+  .section-title { font-size: 12pt; font-weight: 800; color: var(--em-yellow); font-style: italic; }
+  .section-count { margin-left: auto; background: var(--em-yellow); color: var(--em-blue); font-size: 7.5pt; font-weight: 800; padding: 2px 9px; border-radius: 12px; letter-spacing: 0.5px; }
+
+  /* ── CARD ── */
+  .card {
+    background: var(--em-white);
+    border-left: 5px solid var(--em-yellow);
+    border-right: 1px solid var(--em-border);
+    border-bottom: 1px solid var(--em-border);
+    padding: 16px 28px;
+  }
+  .card:nth-child(even) { background: var(--em-off-white); }
+  .card:last-child { border-radius: 0 0 8px 8px; }
+  .card-top      { display: flex; align-items: flex-start; gap: 11px; margin-bottom: 8px; }
+  .card-num      { font-size: 7.5pt; font-weight: 800; color: var(--em-white); background: var(--em-blue); border-radius: 4px; padding: 3px 8px; white-space: nowrap; flex-shrink: 0; margin-top: 2px; letter-spacing: 0.5px; }
+  .card-headline { font-size: 10.5pt; font-weight: 700; color: var(--em-blue); line-height: 1.4; }
+
+  .card-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .pill      { display: inline-flex; align-items: center; font-size: 7.5pt; font-weight: 600; padding: 2px 8px; border-radius: 4px; letter-spacing: 0.2px; }
+  .pill-src  { background: var(--em-blue);     color: var(--em-yellow); }
+  .pill-date { background: var(--em-yellow);   color: var(--em-blue); }
+  .pill-pos  { background: var(--em-green-bg); color: var(--em-green); border: 1px solid #8ED4AE; font-weight: 700; }
+  .pill-neg  { background: var(--em-red-bg);   color: var(--em-red);   border: 1px solid #ECA9A9; font-weight: 700; }
+
+  .card-body   { font-size: 9.5pt; color: var(--em-text-mid); line-height: 1.65; margin-bottom: 12px; font-weight: 400; }
+  .card-body p + p { margin-top: 7px; }
+
+  .orig-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 8.5pt; font-weight: 700;
+    color: var(--em-blue); text-decoration: none;
+    background: var(--em-yellow); border: 2px solid var(--em-blue);
+    padding: 5px 13px; border-radius: 4px; margin-bottom: 10px;
+  }
+  .orig-link:hover { background: var(--em-yellow-lt); }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+  .tag  { font-size: 7pt; font-weight: 700; padding: 2px 8px; border-radius: 3px; background: rgba(36,59,127,0.07); color: var(--em-blue); border: 1px solid rgba(36,59,127,0.18); text-transform: uppercase; letter-spacing: 0.4px; }
+
+  .divider { border: none; border-top: 2px dashed var(--em-yellow); margin: 0; }
+  .no-news { padding: 32px; text-align: center; color: var(--em-text-lt); font-style: italic; background: var(--em-white); border-left: 5px solid var(--em-yellow); border-right: 1px solid var(--em-border); border-bottom: 1px solid var(--em-border); border-radius: 0 0 8px 8px; }
+
+  /* ── FOOTER ── */
+  .footer {
+    margin-top: 18px;
+    background: var(--em-blue);
+    border-radius: 8px;
+    padding: 13px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .footer-l { color: var(--em-yellow); font-size: 8.5pt; font-weight: 700; letter-spacing: 0.3px; display: flex; align-items: center; gap: 8px; }
+  .footer-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--em-yellow); flex-shrink: 0; }
+  .footer-r { color: rgba(255,255,255,0.45); font-size: 8pt; }
+
+  @media print { body { background: #fff; padding: 0; } .page { max-width: 100%; } }
+  @media (max-width: 620px) {
+    .exec-grid { grid-template-columns: 1fr; }
+    .header-top, .header-yellow { flex-direction: column; gap: 8px; text-align: center; }
+    .footer { flex-direction: column; gap: 6px; text-align: center; }
+    .card { padding: 14px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-top">
+      <div>
+        <div class="brand-name">Daily News Updates</div>
+        <div class="brand-sub">Solar &amp; Renewable Energy &nbsp;&#183;&nbsp; India</div>
+      </div>
+      <div class="header-meta">
+        <div class="meta-date">SUNDAY, 06 DECEMBER 2026</div>
+        <div class="meta-edition">Daily News Intelligence &nbsp;&#183;&nbsp; Coverage: Last 2 Days</div>
+      </div>
+    </div>
+    <div class="header-yellow">
+      <div class="hy-tagline">Solar &amp; Renewable Energy India &nbsp;|&nbsp; <em>Daily Market Intelligence</em></div>
+      <div class="hy-coverage">IPO / Stock Market &nbsp;&#183;&nbsp; Industry &nbsp;&#183;&nbsp; Policy &amp; Regulation &nbsp;&#183;&nbsp; Energy Storage</div>
+    </div>
+  </div>
+
+  <!-- EXEC SUMMARY -->
+  <div class="exec-wrap">
+    <div class="exec-label">&#9728; &nbsp;Executive Summary — Top Stories Today &nbsp;(13 articles)</div>
+    <div class="exec-grid">
+      <div class="exec-item"><strong>📈 Reliance Industries poised for multi-year earnings breakout, 18% CAGR growth seen: Mo…</strong>Reliance Industries poised for multi-year earnings breakout, 18% CAGR growth seen: Morgan Stanley  ET EnergyWorld</div>
+      <div class="exec-item"><strong>📈 Saatvik secures an order to supply 200 MW of TOPCon solar modules</strong>Saatvik secures an order to supply 200 MW of TOPCon solar modules  Solarbytes</div>
+      <div class="exec-item"><strong>🏭 Solar industry seeks incentive scheme to cut reliance on imported machinery</strong>Solar industry seeks incentive scheme to cut reliance on imported machinery  Business Standard</div>
+      <div class="exec-item"><strong>🏭 Toyo Engineering India marks 50 yrs with landmark projects, bullish on green energy</strong>Toyo Engineering India marks 50 yrs with landmark projects, bullish on green energy  ET Manufacturing</div>
+    </div>
+  </div>
+
+  <!-- SIGNALS BAR -->
+  <div class="signals">
+    <span class="sig-label">Market Signals</span>
+    <span class="chip chip-blue">&#9675; Policy &amp; Regulation</span>
+    <span class="chip chip-orange">&#9678; Rooftop / PM Surya Ghar</span>
+  </div>
+
+  <!-- SECTION 1: IPO / STOCK -->
+  <div class="section">
+    <div class="section-hdr">
+      <span class="section-icon">📈</span>
+      <span class="section-title">Section 1 — IPO / Stock Market</span>
+      <span class="section-count">3 STORIES</span>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">01</span>
+        <div class="card-headline">Reliance Industries poised for multi-year earnings breakout, 18% CAGR growth seen: Morgan Stanley</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">ET EnergyWorld</span>
+        <span class="pill pill-date">06 Dec 2026, 12:29 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Reliance Industries is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSGU2cUxuOFlJdUxHTDVwekNhSmlHRzd6My1qVFdaVTRyQlVlLTQ0RDZCUlk5dTRzZEJGQUtLNDR5bjdUcU1teUUzanc1SDhaelc4R3Vfekk3RVZRM3ZsTDhDaEI5SllvZHFpbzNIYjZkSkZKYkp4aU1qR3lyeV9WTzdtWWFHMU5WVGw1WkFVN2F5eDN6YnpHNkVfTmRCR0o2RU9rbWg1RWd2ZWFpWXhucnVLUnNMNEpfdldqWm1TeFhkNmM3czFydEd1ZndISThkcWVFQUYxOS1FVFpZQTZrdjZDN3ZqdHZzZ3g0OTR5dEtqU1RyUXF6RNIB_gFBVV95cUxPOTZuYldZY0hVd3lnQk9oQVdPWXBvSTZOaHpqNXlVMWVJaF9lbEZBQnFZRURmQWRVTXRMcmExRzBYNERoNWV0dTF4MFUzZEY1eVNPVVhlbnB6anNZZUhFNnpfY2djYzlGMFBTQXdENl82Tm9XMjZLUWs4aGw5QTQ1NXNNbEJlTWY3MzJJU2pTYy1TY2c1RzhCa0hBMlJHR0o0bXdsUGFEazB6Z0oxdFBiSTNyS1ZiMmF1RS1OclU1WTRhS0Jud0oyenBUVlZKNm5TM0o1SExXSFE3eTdhci1ibHdTUXA2RkF3NTFNSlJRZDQ0Z0ExSGdyZHk2aFVFUQ?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Reliance</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">02</span>
+        <div class="card-headline">Saatvik secures an order to supply 200 MW of TOPCon solar modules</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Solarbytes</span>
+        <span class="pill pill-date">05 Dec 2026, 04:33 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Saatvik has secured a 200 MW solar order, adding to its revenue backlog and reinforcing its position as a key player in India&#x27;s solar market.</p><p>Order wins of this nature strengthen Saatvik&#x27;s manufacturing or EPC pipeline and signal rising demand from utilities, PSUs, or commercial &amp; industrial buyers.</p><p>A growing order book directly supports revenue visibility and investor confidence — it is one of the most-watched metrics for solar manufacturers and EPC companies.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdzdTOC1NcjR2VVU1RURWUEU0US0tODZReHJUSlB0NXNYWTZSdTZnT3NmQjFUMkhpVVV1aEhKdVZUaDk3TFdmdUZQdUVBd2IxZm1rOGVaX2xrUlV6WVA2cTFDWVBTU1E2UTBrVTlaYUxUZHE1N2tydXcxVFlwaTR1Mm1rcW12SU5tc2hSVUJwSURQR3ZCanY5NmxwMFQ3UGs2REs1SWdxZ0JKejA?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Saatvik Solar</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">03</span>
+        <div class="card-headline">Saatvik Green Energy Subsidiary Wins 200 MW Domestic TOPCon Solar Module Order</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Sahi</span>
+        <span class="pill pill-date">04 Dec 2026, 09:35 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Saatvik Green Energy Subsidiary has secured a 200 MW solar order, adding to its revenue backlog and reinforcing its position as a key player in India&#x27;s solar market.</p><p>Order wins of this nature strengthen Saatvik Green Energy Subsidiary&#x27;s manufacturing or EPC pipeline and signal rising demand from utilities, PSUs, or commercial &amp; industrial buyers.</p><p>A growing order book directly supports revenue visibility and investor confidence — it is one of the most-watched metrics for solar manufacturers and EPC companies.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmk3d2ZrUkRYNTRMWHRzQ21LMTZVeTRSamxUcE5FaDVQcHJHMGpqUmlHeXgzN2RvSFh2UHZxZ2huS01jUkNYNmQtOW1VSXJpTFA5MnVHV0puLTNpVUhpZ0NKZnI3OV8teUR3NzNaN0FzUzZYTzZMQm9iTVhoNXJ5NFdsellPMHRyTEhjeENIaERPNDU1TERLQjNKM1A3cGF2Q045SUltQQ?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Saatvik Solar</span><span class="tag">Solar</span></div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: INDUSTRY -->
+  <div class="section">
+    <div class="section-hdr">
+      <span class="section-icon">🏭</span>
+      <span class="section-title">Section 2 — Industry</span>
+      <span class="section-count">10 STORIES</span>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">04</span>
+        <div class="card-headline">Solar industry seeks incentive scheme to cut reliance on imported machinery</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Business Standard</span>
+        <span class="pill pill-date">06 Dec 2026, 03:34 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Solar is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUEFScWVZNXdXaTBrZ3VpRWt3V0xnSHEzWFR0bWM3RmpvZlFRb3otbG1qdnlIT1RWWHZ4eldhdFo5bDM1d0sxOHBzLXdlWTBESV9OeVhPSGxmRlhlT09QbkVZWVYzcEJ2QkphMXlwRFZlRDlYVzRjeWRPR2xaazdneW4tMnNyMG1SYkJhTHRzdElWdk9GS3REMEZFMHNVWUVLY1BDaWhuVDFUU2ZWX3VDNFVOOGRhYWhTNkJaX2JhRFMtREtrelJhQWhMNWoyYWF2ck5hVTNEd3d4RnfSAeABQVVfeXFMTUlpWHZQQlZuSElZdXdNMGNHX0FyaFpfME5SZXVfRUZNTHk0TjVLZDBMdlJyY0Z1R3NRS2NaQzhLQnNXelNEeHJhQTdvRlhRY1AySFhPUVRlN000YjBjMGdxV3RORXlET3BvcUVpdXVfWnV6MjB0bkR5Rlp3YWpJVU5CYTQwV0VYd1hUdGs4U0ZxY1dPOE84R1Bia01sd3k3UHV5UjBacl9BMXJkU0lwakJleGxhTXJva0YySnUtNWRvdTVTRFNsMEt0Rm91OTNEMXlYTWhXdTI1WERPYS1MRzI?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Reliance</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">05</span>
+        <div class="card-headline">Toyo Engineering India marks 50 yrs with landmark projects, bullish on green energy</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">ET Manufacturing</span>
+        <span class="pill pill-date">06 Dec 2026, 02:53 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Toyo Engineering India is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiqgJBVV95cUxOOF9zeHBnUlktc0ozcUQ4aXA0dUVkLU45TUg0cUpVNVNYdnJGNEdOand2YXR3UVFldTg4OEVjOW83UVBXRUpNa0lyNWE3S0k2Y19Ebm43MGhzLWVzdkVpQWJQUE9pY1hKMHRCcHNZVDVKbTAzN2h0X2lNS2h0TUxqdjczTElMNUFycVQxZlZJMzF2VkRmQVBpTmh0MDRfUTdvWllSOWc1WVljQXpjVkIwYXJZZGczbTBkbF9leDc0MWgxazJXcXBmNFJvTGdtbEZpa19mZXB0enprWWR6NFJmTVlLR1JhY3FQWU9lLWxNTjQtZFc0SGRma3Y0YUg4eWNvRUVUOWZCd1h2NGpwNlFZbnczRlFNd0dHWnA3Q0I1UVJfTXN3OHIyR3RB?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">06</span>
+        <div class="card-headline">India&#x27;s Solar Power revolution since 2014: How the Modi Government&#x27;s policies turned the Sun into energy source for the country</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">The Pamphlet</span>
+        <span class="pill pill-date">06 Dec 2026, 01:22 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>The Pamphlet is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxPODVob0pBNTl3SEx5d01LQmUwQl92dDlpdnNXNFQ3R3V5QlBGcDFKSy15Zng2NGx3b3o2bXZnQlNwaVlaVWdvMzBUZlozSGlKa1VHb0NrZmhFNjVqbTEyQVNIb2Nhbi0wbEpKNmh4YnhUdFJOelZscUU1bzl3RGFyM2JqcmE3ZjVJVi02eTgwdWlCV25MdFRNek80RDdZNDR4cGdneWtweHVqNWg5dmhZY19BeDN6akxHMHdVT0Y2YXIxVExueW1OQmRpTGNDd0Nqd3dFMDhCR3VFN1lwek8waS1n?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">07</span>
+        <div class="card-headline">Rooftop Solar in India: Why Discoms Need Smart Grid Software</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Vajiram &amp; Ravi</span>
+        <span class="pill pill-date">06 Dec 2026, 10:31 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>This update relates to India&#x27;s rooftop solar segment — one of the fastest-growing areas of the clean energy market, serving households, businesses, and institutions.</p><p>Government schemes like PM Surya Ghar Muft Bijli Yojana and net metering regulations are enabling millions of Indians to generate their own clean electricity and reduce bills.</p><p>Rooftop solar reduces grid dependency for end-users and promotes distributed generation, playing a vital role alongside large-scale solar parks in India&#x27;s energy transition.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5aRnl6bWllaWtLa0tnRHBZdUJRRi1oVlVXUlZHb1FRTDRiallLSENiRmNDbHZjZ2dfbWdUYXVQbDJwY19XMDRtWmZUcExOdEYzbktmTnU3V3BWejRLdkt1TnktNlhtRTJJeDYwbW9iNzRwdzZi?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Rooftop Solar</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">08</span>
+        <div class="card-headline">Tech Query: Indian Renewable Energy Development Agency (IREDA), HFCL, Rashi Peripherals, RailTel Corporation of India - What is the outlook? Where are these stocks headed?</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">BusinessLine</span>
+        <span class="pill pill-date">05 Dec 2026, 09:49 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>A regulatory or policy development has been announced that could reshape investment flows, project approval timelines, or equipment sourcing in India&#x27;s solar sector.</p><p>Policy signals from MNRE, state energy departments, or CERC are critical inputs for developers planning capacity additions and for financiers structuring project debt.</p><p>India&#x27;s solar market is highly policy-sensitive — clarity and consistency in government regulation are essential for sustaining the pace of renewable capacity addition.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi5gJBVV95cUxNZkd1WGZLWE55NXBsdFhzdDNSMlNVTFJvb2plUDNiWVZVS0tVeFljNWw2WHBVT3lhSWpiWmNNRWFFb0Fqel96SGxPdjFsU1ZxSlp0MUJhNkVOZnU4UVBkOUxCcXRSSmMwMmVXcGRNTnIyQVk0TVhwSHE1V2xDYmdqd1lCalpFTzhRMzg3bHNWY0ZuLTJIQ1YtQlRGMkw3RDN5NHFJVV9vRGhfTk9TbWNVRkpudFRCVjNEVG0wRG9ZUkdfZ0YwbWJ4MWl2ZDV0Vm93eTBKSmlXMDVPcFNkdVd1LU5USzVpMWFvOE53QVBrTTdpWkdPdFFfcUwwMTFFTHJydW5vYWpCNnJLYXFURFctZGIwYXUyVEc3a0kzOTkxMGhMUjhxeVhNWjNVU1lQdnM4MTcyUW9YN1RPZjV6U1ZyaVp5c0xmVFZJakM3cnpoOG5NN0RFNjhhdEJNbEdET25CWVN5M1VR0gHsAkFVX3lxTE5PUGVXUUxOVXRScFNhcVVULXNtbm5ld18zZ2E0anlnRDZxZVhXWnNpTXZJODhscGNpVnBmQUJmUFQ4NmxFMVFqb2FSbTRRd2d2NndyQW45TmpLUDZLejBGaUEzckNFWlE0NGNiRWYtb29xMHhZMFJsdEwxMmRVbjJCZld2NE9XV1JEM3dXS0pILXRYQTlwd3l5MDRNOG5fQV90bkpDNUt5Xy1GZVhaZzdXSHVZZklYRUVwTkJlY3NiNnZZX0FHRWcycmpYS3hQZHVGb1NfYXpJSlh2Y0NlOUVHOU1hZlZ0Q1lzbC1NUXphMTBOV0g3OXdrSGJtTTE0MHliMDlLU1E4VWhJdVRCOXhBcGZuV0kxc1BUajJJc3BWWW9DTFk4allJbTFmcGFPSXYtY3hwcWNTckdyb1hLYksyTC1YcjdQTlF6YjJESld0ZDJpOEJHeTFONUk4Y2FQd3Q3cXlodm5nZUJhb2c?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">IREDA</span><span class="tag">RPO</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">09</span>
+        <div class="card-headline">Renergo leads SECI&#x27;s 5.5 MW rooftop solar tariff ranking in Delhi tender</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Solarbytes</span>
+        <span class="pill pill-date">05 Dec 2026, 02:44 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>This update relates to India&#x27;s rooftop solar segment — one of the fastest-growing areas of the clean energy market, serving households, businesses, and institutions.</p><p>Government schemes like PM Surya Ghar Muft Bijli Yojana and net metering regulations are enabling millions of Indians to generate their own clean electricity and reduce bills.</p><p>Rooftop solar reduces grid dependency for end-users and promotes distributed generation, playing a vital role alongside large-scale solar parks in India&#x27;s energy transition.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTlFN3Z4R3pfQ2dFaHhhbVg1ZlFOUkh3U0JfZ0xRZ2lGMEJQYVQ0cW1IMGJHYkRSUno5Y1VYRnRLU3h5NE5YOHZwMW5UQ2htMTRvdFJQcm5vVFF5UDV3d21yRnBCRFF3UXVmUHl1MjZoVmw2TURtWTQxalpBRWxFeXpjaEZoZEVFM1dlTnpYLUFOMU5NZGs0WXRXaUtEdERmU2pCX0xDWkRxalhiTWladld0UnlEZXdQ?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">SECI</span><span class="tag">Rooftop Solar</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">10</span>
+        <div class="card-headline">India Boosts Clean Energy Manufacturing And Domestic Supply Chains</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Sarkaritel.com</span>
+        <span class="pill pill-date">05 Dec 2026, 06:27 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>India Boosts Clean Energy Manufacturing And Domestic Supply Chains is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNWVpqNWlvRkFscWZNQzJ4MldhTkVRZXg5MDlvYlRtQVdJZEZnb3JfakZ3UHB6YUx4d1BNNXd3aU5QZ1Y4bnBRNmV0bG1nRHhVdEQtUzd0NDRTbHM0dXdYNWtHbjNJNmpFS0p2OUU4UFZaUUUwWTh5YzM4VHl1VjhsRkdlNnEwd1JYcGc?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">11</span>
+        <div class="card-headline">A.P. Moller Capital launches India renewable platform with 5 GW target</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">ET EnergyWorld</span>
+        <span class="pill pill-date">05 Dec 2026, 01:48 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Moller Capital launches India renewable platform with 5 GW target</p><p>A.P. Moller Capital is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUlJJQ1gwVThqUXVFaWptNnpfT0hoT0hTMm1qbkFvZUZvcnBiaHFRM0E3ZnRONUo0MzZ2bExQaExzRjJnQnE2ZHNUdnZvY1BYeFVyS1RZVWZydjdxa3RZQldOQzV6YjZEQnJ3ZzlPX1FVVUZzOFBhTERUTWVmUEJnTE1xODZRUXdYWHU4SUFZVFdYYXZ0UGVaQW5OMEV1WjJuMEVUSC0wN2dRWkF1eVZkVnBDWU5sOEpCS25FSzd1RHJCUG9uVFpweWpQc2lfb3FleGF0dNIB2gFBVV95cUxOX2Ewc29vTXhzSmJFRDBJZmNMSk9OeHVsdHBkSjlBNFFUVW54b2F0UEwzd3BmcjdJbUxGWjZ5eFhBQTI3LXY5UjloSVIxbE5QMGxlak9mRk5iMHQ5YXBaXzFJX0ptcWUtOHhkNWd5Q213WVFWaVpyREh6QmExR21DejBjS0dORUZYY2JBZnd5bWdkNmdkYTFDSzVMWXUxanFxR0NYZ1VwcGxxR0V2ME9ZM3d1ZHhENy03WFFrem1POUxpVDlSajBDX2hqR3RVWmVlcFJsNjdMR2lvQQ?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">12</span>
+        <div class="card-headline">Orb Energy to set up 50 MW solar park in Karnataka</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">ET EnergyWorld</span>
+        <span class="pill pill-date">05 Dec 2026, 01:34 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Orb Energy is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0FidVZQQkM2dlVpRFJJUmlWLTVMRXp1NnZQbTRwN2pDTlc4aFo5QzJJLWJFRTlmWi1IS2RhelhNMUlUQk5zaE1XeWFodzhYT2NxZUI3OExzX1hJVHhyTVhUQ213Y0RWdDlyaWU4dDh2a0hvRmg3eElxMVI0OUxXU09Bc3Nhc1Z6cTBnbEdXS1ZxQ1V3aXRMelctMDRQdGxwb2ZQZXpWOUVqYzdTX3hlWXFWb2hKaDltZUlV0gHAAUFVX3lxTE1tYVgyODJaOFRrWEJ3M1QwcFZYSkcwSHF3aGFIb29ua3BqUnpTNGJmODZLWFhKQ2E0ZWJPMlJNU041a3lMcjBEWkppaUwtMlB1NkNmZDJJeXNpUmlKbGY1bzdkcjhWamFmbS0yekZldndfSE5oTU45VkZfWjk1YUZWb2pJaE9PQXJJRDBRX05LZklNNHJ2dFVDb1hyVUU5eHdBNFljTFkyZ3R2VlNNeWxub3pTNnVDR0l3LUFmeUhBZA?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">13</span>
+        <div class="card-headline">India must balance self-reliance with affordable green energy: Montek Singh Ahluwalia</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">BusinessLine</span>
+        <span class="pill pill-date">04 Dec 2026, 06:39 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>India is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTDJGRGJHemxvWGstZzhpVDE3RVNlTndCMXpWUGMtV3ZmWEhBVF9kM1ZBOHJGT3prU3EwOHJDSUttZVY4NGJRd2wtVVZ3Sjh3bWMyMWNFbFcwa05XTkQ5Rkw4QW95QUVJT3NzREdGRnpRSklsOGI0WDAwMDVTTEE1UndCazU5SFozSERISkFfcG5lWjhOelhFX2RSOU5HZEl2S1YzQzZKZm9xeHRmV2JlTzVPdy03aFJUYlI4RDV5bGlKTXpvb3hmdC1MLVczdlZkbmF4U2dNdjVpSGFPcmlZ0gHmAUFVX3lxTE5Ld25TSkY2UHNDbUFFYlpRemNXZURrSmRBYVhZYnM2SlZmeGhfaXpjU194YUstdUR3ODhrbVo5enBzRDR4Q1RzczVleDcybE9YUGdPNXpKdHdoQmc0ajRFSDNqeWp5UUxVTVFhNC1BaTRpcWNmRm1SeTVnYkkzRl9GWU1aSGd2NXNJVnlZTDlJWWJtY2xxWElTMXhyVlZrYjJKeDRWaFhXYVl3MEdZUDR6NXRXVk5VRFVkdlJEbDVmeHBxaENBS2RoMk8zTWJxd3RfMS1fY0RLSG51Y1VDa3RqNHhIWHZR?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Reliance</span></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-l">
+      <div class="footer-dot"></div>
+      Solar &amp; Renewable Energy India &nbsp;&#183;&nbsp; Daily News Intelligence &nbsp;&#183;&nbsp; Sunday, 06 December 2026
+    </div>
+    <div class="footer-r">Generated 05:49 PM IST &nbsp;&#183;&nbsp; Sources: Google News, Mercom India, PV Magazine &amp; others</div>
+  </div>
+
+</div>
+</body>
+</html>
