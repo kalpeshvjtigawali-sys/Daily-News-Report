@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily News Updates — Solar &amp; Renewable Energy India | Monday, 07 December 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --em-yellow:    #FFDD00;
+    --em-yellow-lt: #FFF9CC;
+    --em-yellow-dk: #F5C800;
+    --em-blue:      #243B7F;
+    --em-blue-mid:  #1A3070;
+    --em-blue-dk:   #152560;
+    --em-orange:    #EA7437;
+    --em-orange-dk: #DA7527;
+    --em-white:     #FFFFFF;
+    --em-off-white: #FAFAFA;
+    --em-light:     #F3F3F3;
+    --em-border:    #E2E2E2;
+    --em-text-dk:   #1A1A2E;
+    --em-text-mid:  #3A4A6B;
+    --em-text-lt:   #6B7A9B;
+    --em-green:     #1B7A45;
+    --em-green-bg:  #E8F5EE;
+    --em-red:       #B22222;
+    --em-red-bg:    #FAEAEA;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10pt;
+    background: #E8E8E8;
+    color: var(--em-text-dk);
+    line-height: 1.55;
+    padding: 24px 20px;
+  }
+  .page { max-width: 980px; margin: 0 auto; }
+
+  /* ── HEADER ── */
+  .header { border-radius: 10px 10px 0 0; overflow: hidden; }
+  .header-top {
+    background: var(--em-blue);
+    padding: 18px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand-name { font-size: 24pt; font-weight: 900; font-style: italic; color: var(--em-yellow); letter-spacing: -0.5px; line-height: 1; }
+  .brand-sub  { font-size: 8.5pt; font-weight: 600; color: rgba(255,255,255,0.55); letter-spacing: 2px; text-transform: uppercase; margin-top: 3px; }
+  .header-meta   { text-align: right; }
+  .meta-date     { color: var(--em-yellow); font-size: 9pt; font-weight: 700; letter-spacing: 1px; }
+  .meta-edition  { color: rgba(255,255,255,0.45); font-size: 8pt; margin-top: 3px; }
+  .header-yellow {
+    background: var(--em-yellow);
+    padding: 12px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .hy-tagline  { font-size: 10.5pt; font-weight: 800; color: var(--em-blue); letter-spacing: 0.2px; }
+  .hy-tagline em { color: var(--em-orange-dk); font-style: normal; }
+  .hy-coverage { font-size: 8pt; font-weight: 600; color: var(--em-blue-mid); opacity: 0.75; }
+
+  /* ── EXEC SUMMARY ── */
+  .exec-wrap {
+    background: var(--em-blue);
+    padding: 20px 32px;
+    border-left: 5px solid var(--em-yellow);
+    border-right: 5px solid var(--em-yellow);
+  }
+  .exec-label { font-size: 7.5pt; font-weight: 800; color: var(--em-yellow); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
+  .exec-grid  { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .exec-item  {
+    background: rgba(255,221,0,0.07);
+    border: 1px solid rgba(255,221,0,0.2);
+    border-left: 4px solid var(--em-yellow);
+    border-radius: 6px;
+    padding: 11px 14px;
+    color: rgba(255,255,255,0.88);
+    font-size: 9pt; line-height: 1.5;
+  }
+  .exec-item strong { display: block; color: var(--em-yellow); font-size: 8.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 4px; }
+
+  /* ── SIGNALS BAR ── */
+  .signals {
+    background: var(--em-yellow);
+    padding: 10px 32px;
+    display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
+    border-left: 5px solid var(--em-yellow);
+    border-right: 5px solid var(--em-yellow);
+    border-bottom: 3px solid var(--em-blue);
+  }
+  .sig-label { font-size: 7.5pt; font-weight: 800; color: var(--em-blue); text-transform: uppercase; letter-spacing: 1px; white-space: nowrap; margin-right: 4px; }
+  .chip { display: inline-flex; align-items: center; gap: 4px; font-size: 7.5pt; font-weight: 700; padding: 3px 10px; border-radius: 20px; letter-spacing: 0.2px; }
+  .chip-blue   { background: var(--em-blue);      color: var(--em-yellow); }
+  .chip-orange { background: var(--em-orange-dk); color: #fff; }
+  .chip-green  { background: var(--em-green);     color: #fff; }
+  .chip-red    { background: var(--em-red);       color: #fff; }
+
+  /* ── SECTION ── */
+  .section { margin-top: 18px; }
+  .section-hdr {
+    background: var(--em-blue);
+    padding: 11px 32px;
+    border-radius: 8px 8px 0 0;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .section-icon  { font-size: 14pt; }
+  .section-title { font-size: 12pt; font-weight: 800; color: var(--em-yellow); font-style: italic; }
+  .section-count { margin-left: auto; background: var(--em-yellow); color: var(--em-blue); font-size: 7.5pt; font-weight: 800; padding: 2px 9px; border-radius: 12px; letter-spacing: 0.5px; }
+
+  /* ── CARD ── */
+  .card {
+    background: var(--em-white);
+    border-left: 5px solid var(--em-yellow);
+    border-right: 1px solid var(--em-border);
+    border-bottom: 1px solid var(--em-border);
+    padding: 16px 28px;
+  }
+  .card:nth-child(even) { background: var(--em-off-white); }
+  .card:last-child { border-radius: 0 0 8px 8px; }
+  .card-top      { display: flex; align-items: flex-start; gap: 11px; margin-bottom: 8px; }
+  .card-num      { font-size: 7.5pt; font-weight: 800; color: var(--em-white); background: var(--em-blue); border-radius: 4px; padding: 3px 8px; white-space: nowrap; flex-shrink: 0; margin-top: 2px; letter-spacing: 0.5px; }
+  .card-headline { font-size: 10.5pt; font-weight: 700; color: var(--em-blue); line-height: 1.4; }
+
+  .card-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .pill      { display: inline-flex; align-items: center; font-size: 7.5pt; font-weight: 600; padding: 2px 8px; border-radius: 4px; letter-spacing: 0.2px; }
+  .pill-src  { background: var(--em-blue);     color: var(--em-yellow); }
+  .pill-date { background: var(--em-yellow);   color: var(--em-blue); }
+  .pill-pos  { background: var(--em-green-bg); color: var(--em-green); border: 1px solid #8ED4AE; font-weight: 700; }
+  .pill-neg  { background: var(--em-red-bg);   color: var(--em-red);   border: 1px solid #ECA9A9; font-weight: 700; }
+
+  .card-body   { font-size: 9.5pt; color: var(--em-text-mid); line-height: 1.65; margin-bottom: 12px; font-weight: 400; }
+  .card-body p + p { margin-top: 7px; }
+
+  .orig-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 8.5pt; font-weight: 700;
+    color: var(--em-blue); text-decoration: none;
+    background: var(--em-yellow); border: 2px solid var(--em-blue);
+    padding: 5px 13px; border-radius: 4px; margin-bottom: 10px;
+  }
+  .orig-link:hover { background: var(--em-yellow-lt); }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+  .tag  { font-size: 7pt; font-weight: 700; padding: 2px 8px; border-radius: 3px; background: rgba(36,59,127,0.07); color: var(--em-blue); border: 1px solid rgba(36,59,127,0.18); text-transform: uppercase; letter-spacing: 0.4px; }
+
+  .divider { border: none; border-top: 2px dashed var(--em-yellow); margin: 0; }
+  .no-news { padding: 32px; text-align: center; color: var(--em-text-lt); font-style: italic; background: var(--em-white); border-left: 5px solid var(--em-yellow); border-right: 1px solid var(--em-border); border-bottom: 1px solid var(--em-border); border-radius: 0 0 8px 8px; }
+
+  /* ── FOOTER ── */
+  .footer {
+    margin-top: 18px;
+    background: var(--em-blue);
+    border-radius: 8px;
+    padding: 13px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .footer-l { color: var(--em-yellow); font-size: 8.5pt; font-weight: 700; letter-spacing: 0.3px; display: flex; align-items: center; gap: 8px; }
+  .footer-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--em-yellow); flex-shrink: 0; }
+  .footer-r { color: rgba(255,255,255,0.45); font-size: 8pt; }
+
+  @media print { body { background: #fff; padding: 0; } .page { max-width: 100%; } }
+  @media (max-width: 620px) {
+    .exec-grid { grid-template-columns: 1fr; }
+    .header-top, .header-yellow { flex-direction: column; gap: 8px; text-align: center; }
+    .footer { flex-direction: column; gap: 6px; text-align: center; }
+    .card { padding: 14px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-top">
+      <div>
+        <div class="brand-name">Daily News Updates</div>
+        <div class="brand-sub">Solar &amp; Renewable Energy &nbsp;&#183;&nbsp; India</div>
+      </div>
+      <div class="header-meta">
+        <div class="meta-date">MONDAY, 07 DECEMBER 2026</div>
+        <div class="meta-edition">Daily News Intelligence &nbsp;&#183;&nbsp; Coverage: Last 2 Days</div>
+      </div>
+    </div>
+    <div class="header-yellow">
+      <div class="hy-tagline">Solar &amp; Renewable Energy India &nbsp;|&nbsp; <em>Daily Market Intelligence</em></div>
+      <div class="hy-coverage">IPO / Stock Market &nbsp;&#183;&nbsp; Industry &nbsp;&#183;&nbsp; Policy &amp; Regulation &nbsp;&#183;&nbsp; Energy Storage</div>
+    </div>
+  </div>
+
+  <!-- EXEC SUMMARY -->
+  <div class="exec-wrap">
+    <div class="exec-label">&#9728; &nbsp;Executive Summary — Top Stories Today &nbsp;(15 articles)</div>
+    <div class="exec-grid">
+      <div class="exec-item"><strong>📈 Tata Power Secures 330 MW Pumped Storage Deal from SJVN</strong>Tata Power Secures 330 MW Pumped Storage Deal from SJVN  Construction World</div>
+      <div class="exec-item"><strong>📈 JSW Energy Adds 1,858 MW Power Capacity, Renewables Account for 61%</strong>JSW Energy Adds 1,858 MW Power Capacity, Renewables Account for 61%  India Business Trade</div>
+      <div class="exec-item"><strong>🏭 Renewables Accounted for 59% of Germany’s Electricity Consumption in 2026</strong>Renewable energy accounted for approximately 59% of Germany’s gross electricity consumption in 2026, up from 55% in 2025, according to preliminary estimates by the country’s environment agency, the Umweltbundesamt (UBA).</div>
+      <div class="exec-item"><strong>🏭 RECPDCL Issues Tender for Renewable Energy Transmission Project in Rajasthan</strong>Listen to this article REC Power Development and Consultancy (RECPDCL) has issued a tender to set up a grid substation at Jaisalmer (Teliwara) and associated</div>
+    </div>
+  </div>
+
+  <!-- SIGNALS BAR -->
+  <div class="signals">
+    <span class="sig-label">Market Signals</span>
+    <span class="chip chip-green">&#9650; Solar EPC &amp; Developer</span>
+    <span class="chip chip-green">&#9650; BESS / Storage</span>
+    <span class="chip chip-blue">&#9675; Policy &amp; Regulation</span>
+    <span class="chip chip-orange">&#9678; Rooftop / PM Surya Ghar</span>
+  </div>
+
+  <!-- SECTION 1: IPO / STOCK -->
+  <div class="section">
+    <div class="section-hdr">
+      <span class="section-icon">📈</span>
+      <span class="section-title">Section 1 — IPO / Stock Market</span>
+      <span class="section-count">5 STORIES</span>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">01</span>
+        <div class="card-headline">Tata Power Secures 330 MW Pumped Storage Deal from SJVN</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Construction World</span>
+        <span class="pill pill-date">07 Dec 2026, 05:02 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Tata Power has secured a 330 MW solar order, adding to its revenue backlog and reinforcing its position as a key player in India&#x27;s solar market.</p><p>Order wins of this nature strengthen Tata Power&#x27;s manufacturing or EPC pipeline and signal rising demand from utilities, PSUs, or commercial &amp; industrial buyers.</p><p>A growing order book directly supports revenue visibility and investor confidence — it is one of the most-watched metrics for solar manufacturers and EPC companies.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVi03Z1lOcmlVQmxNN0xXUUhQNDVXbG9ZUmVhOEczSi1aZVV4VnM0aFRPalBlSUozQmhEbXdqWVFTczJ2a21waW8zX3VDY2tnSE9iYVJkWG1JZVNqazl5ZzA5MElOM09PTk82dnN0YWxfZWUzbG9NZFNaM0I1S0dfQi1sbWJiaU5PRUlOZXRFb0FsQlBVdFJwSTItOERWbVhveTUxaEN2YnF2bTVvejdURENfYzBNSl9oQkQ2aURpRWpwRHlYLTJVRy1BMjNEQTZGdGlJOE5jNDZNU0FP?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Tata Power</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">02</span>
+        <div class="card-headline">JSW Energy Adds 1,858 MW Power Capacity, Renewables Account for 61%</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">India Business Trade</span>
+        <span class="pill pill-date">07 Dec 2026, 02:41 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>India Business Trade is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxORi12NXFsTHEyUU01d3VoZmhtZEFKdnp4Wk1pWEUtRVBKV2VwT1JpNlo4N1AyNmxCMDJfMHJwM1I2NHNIR0lSWVdUTjJSTENNQnFHMENuNDlYYndMSEp0aVRpRU5DcVBhNHI0dDhsRmJpaFZ1WW1vWUFVT1ltUEFtb1lxdkN1V3N6N19NSnNkbUo4LWdDMmViajh6MVk4Qm8?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">JSW Energy</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">03</span>
+        <div class="card-headline">NTPC Green Energy Floats Tender for Robotic Cleaning Systems at 296 MW Solar Plant in Rajasthan</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Energetica India Magazine</span>
+        <span class="pill pill-date">07 Dec 2026, 02:30 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>A 296 MW solar tender has been issued in Rajasthan, creating fresh project opportunities for solar developers, EPC firms, and equipment suppliers across India.</p><p>Competitive bidding for tenders of this scale attracts leading developers and typically results in aggressive tariff discovery, benefiting DISCOMs and end consumers.</p><p>India&#x27;s auction-based solar market has consistently driven tariffs to record lows, making solar one of the cheapest sources of new electricity generation.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNLU9leGdzWE1hS05HSl90ZnliZGFvTUpia1h0bVl6MTlWSV9QcWh4b2F3ckVNN0YyM0xFUHROZWVscWpaWEltZDAtUGV5OVpxWDdVQ1huRGk4NlFuN3prODB6bXNlYUlEb2c2UU9xWWpDTWJZT3Y4YnVFM0Y3M3VpQnNuT2kzTlFxbVlRRDRPSGRyRnVDRGQ0TVBMa1hXU3BqcnpMdXJuWFNOdl9vbVlERmhrUlN3ZE53TUxqT1pQZ1Y3XzVabTBJX2wzeEdqQQ?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">NTPC Green Energy</span><span class="tag">Rajasthan</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">04</span>
+        <div class="card-headline">Premier Energies Acquires 10% Stake in Germany’s RCT Space</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Machine Maker</span>
+        <span class="pill pill-date">07 Dec 2026, 02:16 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Premier Energies is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQTjc0WFBlX1lvcjRNc0lHSk90bUFvM2Utd3hpZk4zdk50Z2Nsdjc0RHBZUkxNUGdSdHVfY2VmQ2xkV1p1U3lmcml4eUM3aWJNalhMa2FDSDdjVThSODYwb0lyYmlIeDZMcXUzYXI3ME03bExGcXZUbDZiSUdFX1FhSUgtc2NnNGFpNkNXOTc5VzRDREYy?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Premier Energies</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">05</span>
+        <div class="card-headline">Fujiyama Power Systems UTLSOLAR Promoter Share Gift Transfer Dec 2026</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Kalkine India</span>
+        <span class="pill pill-date">07 Dec 2026, 11:19 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Fujiyama Power Systems UTLSOLAR Promoter Share Gift Transfer Dec 2026 is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWXptWkxQbmkyb1dJU0UweGcyWHU2MWpkd0xpZzRiZ0ZSR1VBSzBFanFyS2VaMGpDUTQ5Wk5RZUVrNmVwU0tkQ29Ia2d4MEdMLWNLc3ZCMkFaUDFIQUtwaUFBRS00QVp1U0xqTmVEeVpKOFExQ0ktYUg1aG5TZ3RzNi1SaFNrSzZBY01qVG1rUDJlLU1XRXRuTTQxQllvTzdYb3VaT2lqZWJ3VnJpdnN4eDNkN1JVeHA2X2pPOUQyd3kxdDd6Vm5oMGF4VWFOc1hvVHBR?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Fujiyama Solar</span><span class="tag">Solar</span></div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: INDUSTRY -->
+  <div class="section">
+    <div class="section-hdr">
+      <span class="section-icon">🏭</span>
+      <span class="section-title">Section 2 — Industry</span>
+      <span class="section-count">10 STORIES</span>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">06</span>
+        <div class="card-headline">Renewables Accounted for 59% of Germany’s Electricity Consumption in 2026</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">08 Dec 2026, 12:40 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Gross electricity generation from renewable energy sources increased 8% year-over-year (YoY) to 314.5 billion units (BU).</p><p>Wind remained the largest contributor to renewable electricity generation, accounting for over 47%, followed by solar, which accounted for approximately a third of the generation.</p><p>Onshore and offshore wind projects generated 117.5 BU and 30.3 BU of electricity, respectively, while solar projects generated 105.6 BU.</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/renewables-accounted-for-59-of-germanys-electricity-consumption-in-2026" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">07</span>
+        <div class="card-headline">RECPDCL Issues Tender for Renewable Energy Transmission Project in Rajasthan</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">08 Dec 2026, 12:13 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Where clean energy&#x27;s most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean…</p><p>InSTS Rajasthan RECPDCL Renewable Energy tender PREV ALL POSTS NEXT RELATED POSTS Get the most relevant India solar and clean energy news.</p><p>Listen to this article REC Power Development and Consultancy (RECPDCL) has issued a tender to set up a grid substation at Jaisalmer (Teliwara) and associated</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/recpdcl-issues-tender-for-renewable-energy-transmission-project-in-rajasthan" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Transmission</span><span class="tag">REC</span><span class="tag">Rajasthan</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">08</span>
+        <div class="card-headline">Orb Energy to Develop 50 MW Solar Park for SMEs in Karnataka</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">07 Dec 2026, 11:16 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>The project, Solar Park II, was announced more than a year after the company wrapped up its first solar park in Arsikere, Karnataka.</p><p>The 30 MW project was completed in 2025 and 12 SMEs purchased ‘plots’ in the solar park.</p><p>Orb Energy’s solar park model allows SMEs to own off-site solar systems by purchasing individual plots, typically ranging from 1 MW to 5 MW, within a shared facility.</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/orb-energy-to-develop-50-mw-solar-park-for-smes-in-karnataka" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">09</span>
+        <div class="card-headline">Rajkot Municipal Corporation Invites Bids for Rooftop Solar Projects</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">07 Dec 2026, 11:00 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Where clean energy&#x27;s most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean…</p><p>Gujarat Rajkot Municipal Corporation Solar tender PREV ALL POSTS NEXT RELATED POSTS Get the most relevant India solar and clean energy news.</p><p>The Rajkot Municipal Corporation (RMC) has invited bids under four tenders to install grid-connected rooftop solar power systems on municipal buildings across the East, West, and Central zones of…</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/rajkot-municipal-corporation-invites-bids-for-rooftop-solar-projects" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Rooftop Solar</span><span class="tag">RPO</span><span class="tag">Gujarat</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">10</span>
+        <div class="card-headline">RUMSL Floats Tender for Round-the-Clock Renewable Power</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">07 Dec 2026, 09:34 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Where clean energy&#x27;s most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean…</p><p>Bhopal Madhya Pradesh Renewable Energy RUMSL Solar wind PREV ALL POSTS NEXT RELATED POSTS Get the most relevant India solar and clean energy news.</p><p>The Rewa Ultra Mega Solar (RUMSL) has invited bids from renewable energy developers to procure round-the-clock power supply through solar projects, or solar and wind projects with energy storage…</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/rumsl-floats-tender-for-round-the-clock-renewable-power" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Storage</span><span class="tag">Solar</span><span class="tag">Wind</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">11</span>
+        <div class="card-headline">UK Approves 7.65 GW of Long Duration Energy Storage Projects</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">07 Dec 2026, 09:32 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Where clean energy&#x27;s most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean…</p><p>Ceiling Price floor price LDES Ofgem UK PREV ALL POSTS NEXT RELATED POSTS Get the most relevant India solar and clean energy news.</p><p>The UK’s Office of Gas and Electricity Markets (Ofgem) has approved 16 long duration electricity storage (LDES) projects with a cumulative capacity of 7.65 GW under its newly introduced cap-and-floor…</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/uk-approves-7-65-gw-of-long-duration-energy-storage-projects" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Storage</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">12</span>
+        <div class="card-headline">TotalEnergies to Acquire 2 GW Operational Solar Projects from Enerparc</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">07 Dec 2026, 06:06 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>The operational solar projects receive support under Germany’s Renewable Energy Sources Act.</p><p>According to TotalEnergies, the support mechanism provides long-term revenue visibility while allowing the projects to retain exposure to market opportunities.</p><p>The transaction also includes a 5 GW pipeline of projects in the middle and advanced stages of development and Enerparc’s power aggregation and trading business.</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/totalenergies-to-acquire-2-gw-operational-solar-projects-from-enerparc" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">13</span>
+        <div class="card-headline">Renewable Energy Industry Seeks Customs Duty Relief on Key Manufacturing Materials: Govt</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">KNN India</span>
+        <span class="pill pill-date">07 Dec 2026, 05:41 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Renewable Energy Industry has received a key ruling from the regulatory authority, which could directly affect its project economics, tariff recovery, or compliance obligations.</p><p>Regulatory and legal decisions involving GST, tariff adjustments, or compliance orders can materially impact a solar company&#x27;s revenue recognition and project margins.</p><p>The outcome of this case sets a precedent for similar disputes across the sector, making it a development closely watched by developers, financiers, and legal counsel.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxPODNSemRzSFRYbUNEcmg2eHlyTWc3LXY4dHRIVGcyRldiZGtxemRlVWVZN2tvS19LcDBSb1FwMk1KSjEwQ194TmdkdmttNXFwamtzRHNvRUJGSHB1MXZWUEt2NmgxUTM4NG1nbGdySnhWV0tYM1A2MUhyOEROWUk1V0xCTnNiemxXdHRRSnJrM1VpUzNFQ09RUERvdW05MTlrUjFod1EwSUpDaHlrelQwdWVVVDBKNUpmb1lOWVdFMHltLTNza3VZMFRWZHI1N09i?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">14</span>
+        <div class="card-headline">PM Surya Ghar Yojana 2026: Get a Rooftop Solar Plant for Just ₹5,000 - ₹10,000 &amp; Save Up to ₹1,200 on Electricity Bills Every Month</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Jagran Josh</span>
+        <span class="pill pill-date">07 Dec 2026, 05:37 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>This update relates to India&#x27;s rooftop solar segment — one of the fastest-growing areas of the clean energy market, serving households, businesses, and institutions.</p><p>Government schemes like PM Surya Ghar Muft Bijli Yojana and net metering regulations are enabling millions of Indians to generate their own clean electricity and reduce bills.</p><p>Rooftop solar reduces grid dependency for end-users and promotes distributed generation, playing a vital role alongside large-scale solar parks in India&#x27;s energy transition.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiqgJBVV95cUxPdVp2SF9aalVKM08tMWllUDd1T1VWcDdTWFptVnZBMFE1VmY0TnZXOGJXT0x5N3p0eUFRNmt2dGtySG5QYkRUSDlHWHRJbThsXzNOeUtTckJxVUVBeWpvTlJxaXVmTEhVd016RS1Dd3J0RHpxRjhXdi05Zmw0Wk1tTFphYlp5T2ZGTG1Oc0xxSDZBRDFYcXRrX2M2UWN4YzA2UXR1czdzcEd0TXkwNXJLd2g0ZHFTMkRPZDU2X1l5V2tZU2lPUWg3SVBYR3QxbXdSQTZVQ1RmSHZZbWs1RWhra21aazlCMVQtU3JxU0lZblVTTzFSUDQwdDZXUENqOTRWQm9GUVU0SnlpOTZibEdpRkF4Z1FaNVVraGhVM25SeWFXakpUb2wwaEl30gGwAkFVX3lxTE02RHppcGRpcUk4NGVNS3JCOHNaaHdPSzAxV0lRRW1FVjZvMVRIMEgwSF9SLUpuVjJNSjNGOFA3UnlmZnJRMGNubHpfcldwNXRyQTR6d3hjckl5YmNaZFlXSlQwenJTV1U1NU5TVEt3UFVJdWdSLUo2MXNYcmlJQ0xfX2tELXVoMXBXSVY2djRmcG1rTFhSYnhJSnplV0NPVXNTV2puTnE4VEpnNGdjTmh1UHEtS2dyTWNGbC00blFQZUVMVjdEbWJ0Z051dng1YVFDMEljMm1TZXlPeU52S3VodXJkZzZ3ZGU5Skp0dk5HVjI3RjM0SEdXd1ZpdXV4TGtYQ3pOSjhBcWZVN3c4NlNSU241eXV6VmZEQ2tIVlJleEdvTUZueEMzNlo3UGtFRzI?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Rooftop Solar</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">15</span>
+        <div class="card-headline">SPDA Appoints Ravi Verma as Joint CEO to Strengthen Renewable Energy Policy Advocacy</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">https://hrtoday.in/</span>
+        <span class="pill pill-date">07 Dec 2026, 05:33 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>A regulatory or policy development has been announced that could reshape investment flows, project approval timelines, or equipment sourcing in India&#x27;s solar sector.</p><p>Policy signals from MNRE, state energy departments, or CERC are critical inputs for developers planning capacity additions and for financiers structuring project debt.</p><p>India&#x27;s solar market is highly policy-sensitive — clarity and consistency in government regulation are essential for sustaining the pace of renewable capacity addition.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVJNVGdQWjZPU19IMU1wZ2hLUU1vMDVfei0yV3FObTF3eDJGWUlhSjBJSm9laVlNS1JzVFV6V2ZsQWVkX1l4LWtkaGh5VUxDZGpCaFhiejU4QW1uYW9pYWh1Tzk5Z3lCeFRIUkJQeDhxM1B2UlZoYy01NXNjdWFUd1ZoWUVwTTNEZzU1TUFQWDlIT1VTd1VPcUx3Z2RfQmRuZXN3SjRvMA?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-l">
+      <div class="footer-dot"></div>
+      Solar &amp; Renewable Energy India &nbsp;&#183;&nbsp; Daily News Intelligence &nbsp;&#183;&nbsp; Monday, 07 December 2026
+    </div>
+    <div class="footer-r">Generated 07:27 PM IST &nbsp;&#183;&nbsp; Sources: Google News, Mercom India, PV Magazine &amp; others</div>
+  </div>
+
+</div>
+</body>
+</html>
