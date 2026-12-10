@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily News Updates — Solar &amp; Renewable Energy India | Friday, 11 December 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --em-yellow:    #FFDD00;
+    --em-yellow-lt: #FFF9CC;
+    --em-yellow-dk: #F5C800;
+    --em-blue:      #243B7F;
+    --em-blue-mid:  #1A3070;
+    --em-blue-dk:   #152560;
+    --em-orange:    #EA7437;
+    --em-orange-dk: #DA7527;
+    --em-white:     #FFFFFF;
+    --em-off-white: #FAFAFA;
+    --em-light:     #F3F3F3;
+    --em-border:    #E2E2E2;
+    --em-text-dk:   #1A1A2E;
+    --em-text-mid:  #3A4A6B;
+    --em-text-lt:   #6B7A9B;
+    --em-green:     #1B7A45;
+    --em-green-bg:  #E8F5EE;
+    --em-red:       #B22222;
+    --em-red-bg:    #FAEAEA;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10pt;
+    background: #E8E8E8;
+    color: var(--em-text-dk);
+    line-height: 1.55;
+    padding: 24px 20px;
+  }
+  .page { max-width: 980px; margin: 0 auto; }
+
+  /* ── HEADER ── */
+  .header { border-radius: 10px 10px 0 0; overflow: hidden; }
+  .header-top {
+    background: var(--em-blue);
+    padding: 18px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand-name { font-size: 24pt; font-weight: 900; font-style: italic; color: var(--em-yellow); letter-spacing: -0.5px; line-height: 1; }
+  .brand-sub  { font-size: 8.5pt; font-weight: 600; color: rgba(255,255,255,0.55); letter-spacing: 2px; text-transform: uppercase; margin-top: 3px; }
+  .header-meta   { text-align: right; }
+  .meta-date     { color: var(--em-yellow); font-size: 9pt; font-weight: 700; letter-spacing: 1px; }
+  .meta-edition  { color: rgba(255,255,255,0.45); font-size: 8pt; margin-top: 3px; }
+  .header-yellow {
+    background: var(--em-yellow);
+    padding: 12px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .hy-tagline  { font-size: 10.5pt; font-weight: 800; color: var(--em-blue); letter-spacing: 0.2px; }
+  .hy-tagline em { color: var(--em-orange-dk); font-style: normal; }
+  .hy-coverage { font-size: 8pt; font-weight: 600; color: var(--em-blue-mid); opacity: 0.75; }
+
+  /* ── EXEC SUMMARY ── */
+  .exec-wrap {
+    background: var(--em-blue);
+    padding: 20px 32px;
+    border-left: 5px solid var(--em-yellow);
+    border-right: 5px solid var(--em-yellow);
+  }
+  .exec-label { font-size: 7.5pt; font-weight: 800; color: var(--em-yellow); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
+  .exec-grid  { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .exec-item  {
+    background: rgba(255,221,0,0.07);
+    border: 1px solid rgba(255,221,0,0.2);
+    border-left: 4px solid var(--em-yellow);
+    border-radius: 6px;
+    padding: 11px 14px;
+    color: rgba(255,255,255,0.88);
+    font-size: 9pt; line-height: 1.5;
+  }
+  .exec-item strong { display: block; color: var(--em-yellow); font-size: 8.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 4px; }
+
+  /* ── SIGNALS BAR ── */
+  .signals {
+    background: var(--em-yellow);
+    padding: 10px 32px;
+    display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
+    border-left: 5px solid var(--em-yellow);
+    border-right: 5px solid var(--em-yellow);
+    border-bottom: 3px solid var(--em-blue);
+  }
+  .sig-label { font-size: 7.5pt; font-weight: 800; color: var(--em-blue); text-transform: uppercase; letter-spacing: 1px; white-space: nowrap; margin-right: 4px; }
+  .chip { display: inline-flex; align-items: center; gap: 4px; font-size: 7.5pt; font-weight: 700; padding: 3px 10px; border-radius: 20px; letter-spacing: 0.2px; }
+  .chip-blue   { background: var(--em-blue);      color: var(--em-yellow); }
+  .chip-orange { background: var(--em-orange-dk); color: #fff; }
+  .chip-green  { background: var(--em-green);     color: #fff; }
+  .chip-red    { background: var(--em-red);       color: #fff; }
+
+  /* ── SECTION ── */
+  .section { margin-top: 18px; }
+  .section-hdr {
+    background: var(--em-blue);
+    padding: 11px 32px;
+    border-radius: 8px 8px 0 0;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .section-icon  { font-size: 14pt; }
+  .section-title { font-size: 12pt; font-weight: 800; color: var(--em-yellow); font-style: italic; }
+  .section-count { margin-left: auto; background: var(--em-yellow); color: var(--em-blue); font-size: 7.5pt; font-weight: 800; padding: 2px 9px; border-radius: 12px; letter-spacing: 0.5px; }
+
+  /* ── CARD ── */
+  .card {
+    background: var(--em-white);
+    border-left: 5px solid var(--em-yellow);
+    border-right: 1px solid var(--em-border);
+    border-bottom: 1px solid var(--em-border);
+    padding: 16px 28px;
+  }
+  .card:nth-child(even) { background: var(--em-off-white); }
+  .card:last-child { border-radius: 0 0 8px 8px; }
+  .card-top      { display: flex; align-items: flex-start; gap: 11px; margin-bottom: 8px; }
+  .card-num      { font-size: 7.5pt; font-weight: 800; color: var(--em-white); background: var(--em-blue); border-radius: 4px; padding: 3px 8px; white-space: nowrap; flex-shrink: 0; margin-top: 2px; letter-spacing: 0.5px; }
+  .card-headline { font-size: 10.5pt; font-weight: 700; color: var(--em-blue); line-height: 1.4; }
+
+  .card-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .pill      { display: inline-flex; align-items: center; font-size: 7.5pt; font-weight: 600; padding: 2px 8px; border-radius: 4px; letter-spacing: 0.2px; }
+  .pill-src  { background: var(--em-blue);     color: var(--em-yellow); }
+  .pill-date { background: var(--em-yellow);   color: var(--em-blue); }
+  .pill-pos  { background: var(--em-green-bg); color: var(--em-green); border: 1px solid #8ED4AE; font-weight: 700; }
+  .pill-neg  { background: var(--em-red-bg);   color: var(--em-red);   border: 1px solid #ECA9A9; font-weight: 700; }
+
+  .card-body   { font-size: 9.5pt; color: var(--em-text-mid); line-height: 1.65; margin-bottom: 12px; font-weight: 400; }
+  .card-body p + p { margin-top: 7px; }
+
+  .orig-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 8.5pt; font-weight: 700;
+    color: var(--em-blue); text-decoration: none;
+    background: var(--em-yellow); border: 2px solid var(--em-blue);
+    padding: 5px 13px; border-radius: 4px; margin-bottom: 10px;
+  }
+  .orig-link:hover { background: var(--em-yellow-lt); }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+  .tag  { font-size: 7pt; font-weight: 700; padding: 2px 8px; border-radius: 3px; background: rgba(36,59,127,0.07); color: var(--em-blue); border: 1px solid rgba(36,59,127,0.18); text-transform: uppercase; letter-spacing: 0.4px; }
+
+  .divider { border: none; border-top: 2px dashed var(--em-yellow); margin: 0; }
+  .no-news { padding: 32px; text-align: center; color: var(--em-text-lt); font-style: italic; background: var(--em-white); border-left: 5px solid var(--em-yellow); border-right: 1px solid var(--em-border); border-bottom: 1px solid var(--em-border); border-radius: 0 0 8px 8px; }
+
+  /* ── FOOTER ── */
+  .footer {
+    margin-top: 18px;
+    background: var(--em-blue);
+    border-radius: 8px;
+    padding: 13px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .footer-l { color: var(--em-yellow); font-size: 8.5pt; font-weight: 700; letter-spacing: 0.3px; display: flex; align-items: center; gap: 8px; }
+  .footer-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--em-yellow); flex-shrink: 0; }
+  .footer-r { color: rgba(255,255,255,0.45); font-size: 8pt; }
+
+  @media print { body { background: #fff; padding: 0; } .page { max-width: 100%; } }
+  @media (max-width: 620px) {
+    .exec-grid { grid-template-columns: 1fr; }
+    .header-top, .header-yellow { flex-direction: column; gap: 8px; text-align: center; }
+    .footer { flex-direction: column; gap: 6px; text-align: center; }
+    .card { padding: 14px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-top">
+      <div>
+        <div class="brand-name">Daily News Updates</div>
+        <div class="brand-sub">Solar &amp; Renewable Energy &nbsp;&#183;&nbsp; India</div>
+      </div>
+      <div class="header-meta">
+        <div class="meta-date">FRIDAY, 11 DECEMBER 2026</div>
+        <div class="meta-edition">Daily News Intelligence &nbsp;&#183;&nbsp; Coverage: Last 2 Days</div>
+      </div>
+    </div>
+    <div class="header-yellow">
+      <div class="hy-tagline">Solar &amp; Renewable Energy India &nbsp;|&nbsp; <em>Daily Market Intelligence</em></div>
+      <div class="hy-coverage">IPO / Stock Market &nbsp;&#183;&nbsp; Industry &nbsp;&#183;&nbsp; Policy &amp; Regulation &nbsp;&#183;&nbsp; Energy Storage</div>
+    </div>
+  </div>
+
+  <!-- EXEC SUMMARY -->
+  <div class="exec-wrap">
+    <div class="exec-label">&#9728; &nbsp;Executive Summary — Top Stories Today &nbsp;(15 articles)</div>
+    <div class="exec-grid">
+      <div class="exec-item"><strong>📈 NTPC Green Energy Signs Agreement for 9 GW Renewable Energy Projects in Telangana</strong>NTPC Green Energy Signs Agreement for 9 GW Renewable Energy Projects in Telangana  Sahi</div>
+      <div class="exec-item"><strong>📈 Oil drifts down on supply outlook, stronger dollar</strong>Oil drifts down on supply outlook, stronger dollar  ET EnergyWorld</div>
+      <div class="exec-item"><strong>🏭 CERC Grants Relief to 36.3 MW Wind Project Delayed by Theft, Vandalism</strong>The Central Electricity Regulatory Commission (CERC) has granted a wind power developer an extension until December 31, 2026, to inject infirm power into the grid for 36.3 MW of wind power capacity in Maharashtra, following commis…</div>
+      <div class="exec-item"><strong>🏭 AMPIN Secures $27 Million for Energy Storage, Cell Manufacturing Expansion</strong>New Delhi-based renewable energy company AMPIN Energy Transition has secured €25 million (~₹2.51 billion) in long-term financing from Oesterreichische Entwicklungsbank AG (OeEB), the Development Bank of Austria, taking the bank’s …</div>
+    </div>
+  </div>
+
+  <!-- SIGNALS BAR -->
+  <div class="signals">
+    <span class="sig-label">Market Signals</span>
+    <span class="chip chip-green">&#9650; Solar EPC &amp; Developer</span>
+    <span class="chip chip-green">&#9650; BESS / Storage</span>
+    <span class="chip chip-green">&#9650; RE Financing</span>
+    <span class="chip chip-blue">&#9675; Policy &amp; Regulation</span>
+    <span class="chip chip-orange">&#9678; Rooftop / PM Surya Ghar</span>
+    <span class="chip chip-orange">&#9678; Green Hydrogen</span>
+  </div>
+
+  <!-- SECTION 1: IPO / STOCK -->
+  <div class="section">
+    <div class="section-hdr">
+      <span class="section-icon">📈</span>
+      <span class="section-title">Section 1 — IPO / Stock Market</span>
+      <span class="section-count">5 STORIES</span>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">01</span>
+        <div class="card-headline">NTPC Green Energy Signs Agreement for 9 GW Renewable Energy Projects in Telangana</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Sahi</span>
+        <span class="pill pill-date">10 Dec 2026, 09:49 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>NTPC Green Energy is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNGg5N3V6WkI4M3p5SEhYRlhHa1B6dW1YWmpqUWdRei02SmhMNXlYdzNoQnE2TlAwTEN0Q01KUzVaQ3p4UHVvelFXVkJUc0JzUWQwMTFfRnAwVFQ1bUVMWkJoQ1hOSWpNTTZRSl9oYjB6aWRVTnhBdGFlbkVvT2FfZF8zTWtaWVI2YXdacDlrX2Q3c3BGOHlZVnBFV2ZoeEZSbGFBOWFub2kyUGs?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">NTPC Green Energy</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">02</span>
+        <div class="card-headline">Oil drifts down on supply outlook, stronger dollar</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">ET EnergyWorld</span>
+        <span class="pill pill-date">10 Dec 2026, 06:34 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Oil is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3daSkdJbWlLeDNtcXVxWkRCY2tYc0E4bmhwbmk5eXQzRnk4eWJuNGd1N19LTVE3aXRkWHdMbmdZRkNLTzR1aG14ODlUMlRrdzBlY0w0Z2FXN3BZa1A5Y0hrVGkxUmJUUl9TVWQ1cDZ5cFE5QWJRUFI0XzhBM1JKQk1hWmxBUVBpTHd1ZWVFbVg3cWVOc1N6UHA0aEVpOE9jN0VMLWNNd3lhdHg4dEs2b2ZEdjllRE9uTTVDbtIBwgFBVV95cUxNei15aXZwMFB5Zkt5STI3U1pWblVSclZmMTRQMmVNUVhja3BnNHFyR0Mta0FZME4tanQ3RWpIajNXQmxZRDJiOGRtS3ozQ2VwR3gwcHYxekgxQVVBeWZ2YnlMWlZLT292QkkwYlgwcWJrcTNhTXFSV21veUhONTNCVVlKN005bmRxUTRFOFRGYjZDNVd0QVdfUk5Bbm9WbVFqTDhWVHdJRDhxaUxLdDdTWm1ZSlNRWS1wc2w1ZUY0TjhQdw?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">03</span>
+        <div class="card-headline">Tata Power-DDL prepares to meet 1,950 MW winter peak demand in North Delhi</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">ET EnergyWorld</span>
+        <span class="pill pill-date">10 Dec 2026, 06:06 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Tata Power-DDL is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNVR6SkdzdE55ejNMOTZnbXJIUEVxNzVObUxPLU10SE1CWTZwYkg4R0JWVjhYRkNGWlNBQlppRXVmemFRMFFNVk56a19zcVhKUGV0ckREczNzRDcwdzQ4RnVFU01PNzE1MG9YWWdSWWJUQ2NrNXg4NUR4UTNEMGxMcVFnVll2aUExWXAxTjRkMUdNbkwxREI0NU9oeWZGb0JoUzhZcmlzTlBkMHlpZkVlV242aVRKS3VObFpXdzV3Z252YUtqbDhLR0hLeVpoNGhldnJRZ9IB2gFBVV95cUxNVmlXS2JLWDBxSW0zaV9ybDJLank4c1JodFA1c2RaYzJfanBLZ1JSZWx4RTlfVDRuZFVOemJpelRMa3pkQVNqZ09KWmFtRXg1UDNwUHVfb3NoTFVJLW1aVnhlSTZQVkczV2hBWVNVOEdNLWp1Sk9MYnR1dUpzdndEbXlGWjI2YmhJandXby1ScjdaMjc5amRxcHBHaWFXeGdNejRhNVd0aHJ5Ry0wNzJ5SVJORkZtOTJfM0pPRmNkMGNsNHZXUU5KZ2MyNnVRa3JOTDNYVjA4M2h4dw?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Tata Power</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">04</span>
+        <div class="card-headline">Jayaswal Neco Industries Plans Rs. 40.97 Crore Investment in Solar Power Project with Waaree Group</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">scanx.trade</span>
+        <span class="pill pill-date">10 Dec 2026, 08:42 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Jayaswal Neco Industries Plans Rs.</p><p>40.97 Crore Investment in Solar Power Project with Waaree Group</p><p>Jayaswal Neco Industries has raised ₹40.97 Crore in fresh capital, strengthening its financial position to fund upcoming capacity additions, project development, or debt reduction.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYUxKaTJvQ3VhakF1UURHSURXbXFCNnREYUNRekhhYjZ5MWlkTGxzbWE0QWlZbUM0YXh6V2FXUzFXSHVnLWpjQzQwQ2VfWEUyOXJpOHg2ZDlBSzd5amZfQ3VjYzBMMUpaYlM3b0kxYzZpQ1k1Mm1UUXRpLUZkQzBpY3lzdEVkZmlPbUR2VGV2MkpmSXgteERvVHYybFJHQ010V25yYkpYd3Z1Tm5aaXBPSDUxdUpXaTB1MHVHbXlqOTNiTVB0NUMzcDNFYVlTRlpNVVhSN3BxY3N6dnpjWXp1N1RPaHhxd0FIVHc?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Waaree Energies</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">05</span>
+        <div class="card-headline">JSW Energy Reaches 15.3 GW Capacity With 9.35 GW Renewable Energy Portfolio</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">SolarQuarter</span>
+        <span class="pill pill-date">09 Dec 2026, 12:06 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>JSW Energy is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNVm9GQWFJdjBtZGI2Z0d1VTZIbHhuWlZHVmFEU25jQ1FsWVNJM2Ztb1ZpOExIUV9sTnJ2bE9wc0Jra3ZiUTdYYXRuTjBpazY1V1phSXJJeUJqZ2tqQVNvbkhxNmlVQmpOaV82T3dUVVFISmZlbWtTUmQ5bEQyaXdxbk9kRllfMDQxQTZwSE5ybjlLd0JGMlpVZV9NYkJ0VFhzY1J2ekRYdXJnOFFmdFRSQUtn?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">JSW Energy</span><span class="tag">Solar</span></div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: INDUSTRY -->
+  <div class="section">
+    <div class="section-hdr">
+      <span class="section-icon">🏭</span>
+      <span class="section-title">Section 2 — Industry</span>
+      <span class="section-count">10 STORIES</span>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">06</span>
+        <div class="card-headline">CERC Grants Relief to 36.3 MW Wind Project Delayed by Theft, Vandalism</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">11 Dec 2026, 12:45 AM IST</span>
+        <span class="pill pill-neg">&#10006; Negative</span>
+      </div>
+      <div class="card-body"><p>Where clean energy&#x27;s most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean…</p><p>CERC Extension Maharashtra wind PREV ALL POSTS NEXT RELATED POSTS Get the most relevant India solar and clean energy news.</p><p>The Central Electricity Regulatory Commission (CERC) has granted a wind power developer an extension until December 31, 2026, to inject infirm power into the grid for 36.3 MW of wind power capacity…</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/cerc-grants-relief-to-36-3-mw-wind-project-delayed-by-theft-vandalism" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">CERC</span><span class="tag">REC</span><span class="tag">Maharashtra</span><span class="tag">Wind</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">07</span>
+        <div class="card-headline">AMPIN Secures $27 Million for Energy Storage, Cell Manufacturing Expansion</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">10 Dec 2026, 11:55 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>The financing will support the development of greenfield renewable energy projects and the expansion of battery energy storage systems and solar cell manufacturing capabilities in India.</p><p>OeEB had previously committed €25 million (~$27.18 million) to AMPIN.</p><p>The financing will help AMPIN expand its renewable energy generation portfolio and strengthen its presence in domestic clean energy manufacturing and energy storage.</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/ampin-secures-e25-million-energy-storage-cell-manufacturing-expansion" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Storage</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">08</span>
+        <div class="card-headline">Can India-Canada Talks Boost Clean Energy Ties? Climate Experts See Opportunity</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">News18</span>
+        <span class="pill pill-date">10 Dec 2026, 11:27 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Climate Experts See Opportunity</p><p>News18 is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVXg0UEhvQ0s1NFU3bHQtNElpQWQwaVE0U0hfYjNocFlxR2dSdjVvM1loN3k0WlRKMEg0TE9OOHVXTklra2dMMnFkTV9kR3NJVXU3UGFCQU02Y3cwQUpXZFF2NGc0Z3pLV3lYSFZpclE2d3l6c1Juemc0Wjh3bjJENXBiNnVXY1VPcVVLclZVUERHczJHOUxscEVLZmlWdjhYX2NLSXVtWXBQdEZJOTdyc1prSnVtOGlWMXJjNUdWWGNTdGpBdUQtWNIBzgFBVV95cUxQdmJ3MXdBSVhMNXcwMzRRQkh2cHN4ZTdMalAwRUpsb2V0Qm4zVTd4VjN4SFZQR2pWOGl4cW12aDgzMDkzbC1ocWlLZTVCZGZrd0UxTGtRRVJrTndkYjNnd3NjbmQtQUFMdU93WFZTbDhicXdwb2pUcDlvbzIwSTVUdWEzQ19Tei1LWTlPM3ZsZzdCbFlVTjdIWl85LWw4V3VqYVgybUxpRGhfZFByNWU5b2U1TWEtUHBGYU9mc0FhUVJoZHNWeFdLNzliWGhfUQ?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">09</span>
+        <div class="card-headline">India Invites Greater German Participation in Renewable Energy Manufacturing, Green Hydrogen</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">The Indian Awaaz</span>
+        <span class="pill pill-date">10 Dec 2026, 11:02 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>India Invites Greater German Participation has disclosed its latest financial results, offering a window into its revenue growth, operational efficiency, and profitability for the reporting period.</p><p>Key performance indicators — including revenue from operations, EBITDA margins, and net profit — reflect the company&#x27;s project commissioning pace and order execution progress.</p><p>Earnings releases are pivotal events for stock market investors, often driving near-term price action and shaping analyst target revisions.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0E1X1NrYkZwTFlwZHZSYmNqR0REdllaLTdvYzUzZUJVY3N6ekpzVVpHcDJqaTNaN0RrZEdmOGgxQVlFVDRLMlU1Wi1NSXhfV1JyaWtvVFU0U29ja1FiZmM1N3M0eE5EcWdTYmx5bmtFTG9yUWhFRUF6VXM1NUJyOGZCOGNGTlRXME5FMHNPT3BBYXg2OVpDX1VxRHkwa3haYjRJeEFyeExNbEhRZjlCR051SWdhSlhGMWJF?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Green Hydrogen</span><span class="tag">Hydrogen</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">10</span>
+        <div class="card-headline">Gujarat Regulator Grants Developer Month-long Extension for 25 MW Solar Project</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">10 Dec 2026, 09:21 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Where clean energy&#x27;s most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean…</p><p>Extension GERC Gujarat Solar PREV ALL POSTS NEXT RELATED POSTS Get the most relevant India solar and clean energy news.</p><p>The Gujarat Electricity Regulatory Commission (GERC) has granted a final, non-extendable period of one month to commission a 25 MW solar power project in the Amreli district of the state.</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/gujarat-regulator-grants-developer-month-long-extension-for-25-mw-solar-project" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Gujarat</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">11</span>
+        <div class="card-headline">Adani Green Energy Signs 25-Year Power Purchase Agreements For 410 MW Solar And Wind Projects In India</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Kotak Neo</span>
+        <span class="pill pill-date">10 Dec 2026, 07:12 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Adani Green Energy is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX1NFZUUwX00zNXZxMDlxcHVVbEV2VTBvZ1E0SnZCZ1BLVFZzNG5mS2ZMaWE0cHFDMEZaU1lIV29GbmRybURxT0RWSk1mRWVoajJEZ1NPZTZ3YUdWejBrQnBCQXRUclUtVWNGbzNfS0tUaHpwU1J1OWRERXZRcWJYekhEX2FyZTM4Z09PckZTZFBKU2FCdjkxbzViVHBrWmFnZm5KbGhXLTlaYlNYM2xldEphVm1QSVJsSzdnNFJCdVYzbWU1R2d5bXNjU2pIcjNqY2ZUZXltSQ?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Adani Green</span><span class="tag">Solar</span><span class="tag">Wind</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">12</span>
+        <div class="card-headline">BESCOM Declares Winners of 500 MW Distributed Solar Projects Auction</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">10 Dec 2026, 07:06 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Where clean energy&#x27;s most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean…</p><p>10 Auction BESCOM Breaking Breaking News Solar PREV ALL POSTS NEXT RELATED POSTS Get the most relevant India solar and clean energy news.</p><p>Bengaluru Electricity Supply Company (BESCOM) has announced the winners of its auction to develop 500 MW of grid-connected distributed solar projects.</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/bescom-declares-winners-of-500-mw-distributed-solar-projects-auction" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">13</span>
+        <div class="card-headline">Smartgrid Analytics to deploy Solvyn AURA platform across BluPine Energy’s battery storage portfolio</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">pv magazine India</span>
+        <span class="pill pill-date">10 Dec 2026, 06:42 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Technology &amp; Products See all Smartgrid Analytics to deploy Solvyn AURA platform across BluPine Energy’s battery storage portfolio The AI-powered decision and revenue intelligence platform will be…</p><p>By Uma Gupta 10 Dec 2026 Technology &amp; Products Artificial intelligence Energy Storage grid integration Highlights Utility-scale Smartgrid Analytics has signed an agreement with independent power…</p><p>The initial deployment will cover 160 MWh of battery storage capacity across two firm and dispatchable renewable energy (FDRE) projects: 100 MWh at the SJVN FDRE project and 60 MWh at the NHPC FDRE…</p></div>
+      <a class="orig-link" href="https://www.pv-magazine-india.com/2026/12/10/smartgrid-analytics-to-deploy-solvyn-aura-platform-across-blupine-energys-battery-storage-portfolio/" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Battery Storage</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">14</span>
+        <div class="card-headline">POWERGRID to Build Transmission System for 7.5 GW Renewable Projects in Leh</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Mercomindia.com RSS feed</span>
+        <span class="pill pill-date">10 Dec 2026, 06:35 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>The Power Grid Corporation of India (POWERGRID) will implement the transmission project under the regulated tariff mechanism.</p><p>The transmission project’s estimated cost is ₹314.28 billion (~$3.46 billion).</p><p>The transmission system will facilitate the integration of 3.75 GW of renewable energy during solar hours and 3.75 GW during non-solar hours.</p></div>
+      <a class="orig-link" href="https://www.mercomindia.com/powergrid-to-build-transmission-system-for-7-5-gw-renewable-projects-in-leh" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Transmission</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">15</span>
+        <div class="card-headline">Telangana signs 18 renewable energy MoUs worth Rs 1.58 lakh crore</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Power Peak Digest</span>
+        <span class="pill pill-date">10 Dec 2026, 06:09 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Telangana is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYzkzM19MbDZkaTNtMm12cjRWbFphQXN4Zk9RTzBZU0t4cWpwWGZhYkpOdWdoU3ZFRFo4cWVzWjR3SVR6Z3pVQ0ExdklLYkE0TnRCb0s0S0NrbnRlUmFwRkQ1M1hZZ2pQSTZjTXNYR0phUGRPY0VMS3JTWW9Ucms?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-l">
+      <div class="footer-dot"></div>
+      Solar &amp; Renewable Energy India &nbsp;&#183;&nbsp; Daily News Intelligence &nbsp;&#183;&nbsp; Friday, 11 December 2026
+    </div>
+    <div class="footer-r">Generated 12:11 AM IST &nbsp;&#183;&nbsp; Sources: Google News, Mercom India, PV Magazine &amp; others</div>
+  </div>
+
+</div>
+</body>
+</html>
