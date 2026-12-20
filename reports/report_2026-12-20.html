@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily News Updates — Solar &amp; Renewable Energy India | Sunday, 20 December 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --em-yellow:    #FFDD00;
+    --em-yellow-lt: #FFF9CC;
+    --em-yellow-dk: #F5C800;
+    --em-blue:      #243B7F;
+    --em-blue-mid:  #1A3070;
+    --em-blue-dk:   #152560;
+    --em-orange:    #EA7437;
+    --em-orange-dk: #DA7527;
+    --em-white:     #FFFFFF;
+    --em-off-white: #FAFAFA;
+    --em-light:     #F3F3F3;
+    --em-border:    #E2E2E2;
+    --em-text-dk:   #1A1A2E;
+    --em-text-mid:  #3A4A6B;
+    --em-text-lt:   #6B7A9B;
+    --em-green:     #1B7A45;
+    --em-green-bg:  #E8F5EE;
+    --em-red:       #B22222;
+    --em-red-bg:    #FAEAEA;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10pt;
+    background: #E8E8E8;
+    color: var(--em-text-dk);
+    line-height: 1.55;
+    padding: 24px 20px;
+  }
+  .page { max-width: 980px; margin: 0 auto; }
+
+  /* ── HEADER ── */
+  .header { border-radius: 10px 10px 0 0; overflow: hidden; }
+  .header-top {
+    background: var(--em-blue);
+    padding: 18px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand-name { font-size: 24pt; font-weight: 900; font-style: italic; color: var(--em-yellow); letter-spacing: -0.5px; line-height: 1; }
+  .brand-sub  { font-size: 8.5pt; font-weight: 600; color: rgba(255,255,255,0.55); letter-spacing: 2px; text-transform: uppercase; margin-top: 3px; }
+  .header-meta   { text-align: right; }
+  .meta-date     { color: var(--em-yellow); font-size: 9pt; font-weight: 700; letter-spacing: 1px; }
+  .meta-edition  { color: rgba(255,255,255,0.45); font-size: 8pt; margin-top: 3px; }
+  .header-yellow {
+    background: var(--em-yellow);
+    padding: 12px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .hy-tagline  { font-size: 10.5pt; font-weight: 800; color: var(--em-blue); letter-spacing: 0.2px; }
+  .hy-tagline em { color: var(--em-orange-dk); font-style: normal; }
+  .hy-coverage { font-size: 8pt; font-weight: 600; color: var(--em-blue-mid); opacity: 0.75; }
+
+  /* ── EXEC SUMMARY ── */
+  .exec-wrap {
+    background: var(--em-blue);
+    padding: 20px 32px;
+    border-left: 5px solid var(--em-yellow);
+    border-right: 5px solid var(--em-yellow);
+  }
+  .exec-label { font-size: 7.5pt; font-weight: 800; color: var(--em-yellow); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
+  .exec-grid  { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .exec-item  {
+    background: rgba(255,221,0,0.07);
+    border: 1px solid rgba(255,221,0,0.2);
+    border-left: 4px solid var(--em-yellow);
+    border-radius: 6px;
+    padding: 11px 14px;
+    color: rgba(255,255,255,0.88);
+    font-size: 9pt; line-height: 1.5;
+  }
+  .exec-item strong { display: block; color: var(--em-yellow); font-size: 8.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 4px; }
+
+  /* ── SIGNALS BAR ── */
+  .signals {
+    background: var(--em-yellow);
+    padding: 10px 32px;
+    display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
+    border-left: 5px solid var(--em-yellow);
+    border-right: 5px solid var(--em-yellow);
+    border-bottom: 3px solid var(--em-blue);
+  }
+  .sig-label { font-size: 7.5pt; font-weight: 800; color: var(--em-blue); text-transform: uppercase; letter-spacing: 1px; white-space: nowrap; margin-right: 4px; }
+  .chip { display: inline-flex; align-items: center; gap: 4px; font-size: 7.5pt; font-weight: 700; padding: 3px 10px; border-radius: 20px; letter-spacing: 0.2px; }
+  .chip-blue   { background: var(--em-blue);      color: var(--em-yellow); }
+  .chip-orange { background: var(--em-orange-dk); color: #fff; }
+  .chip-green  { background: var(--em-green);     color: #fff; }
+  .chip-red    { background: var(--em-red);       color: #fff; }
+
+  /* ── SECTION ── */
+  .section { margin-top: 18px; }
+  .section-hdr {
+    background: var(--em-blue);
+    padding: 11px 32px;
+    border-radius: 8px 8px 0 0;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .section-icon  { font-size: 14pt; }
+  .section-title { font-size: 12pt; font-weight: 800; color: var(--em-yellow); font-style: italic; }
+  .section-count { margin-left: auto; background: var(--em-yellow); color: var(--em-blue); font-size: 7.5pt; font-weight: 800; padding: 2px 9px; border-radius: 12px; letter-spacing: 0.5px; }
+
+  /* ── CARD ── */
+  .card {
+    background: var(--em-white);
+    border-left: 5px solid var(--em-yellow);
+    border-right: 1px solid var(--em-border);
+    border-bottom: 1px solid var(--em-border);
+    padding: 16px 28px;
+  }
+  .card:nth-child(even) { background: var(--em-off-white); }
+  .card:last-child { border-radius: 0 0 8px 8px; }
+  .card-top      { display: flex; align-items: flex-start; gap: 11px; margin-bottom: 8px; }
+  .card-num      { font-size: 7.5pt; font-weight: 800; color: var(--em-white); background: var(--em-blue); border-radius: 4px; padding: 3px 8px; white-space: nowrap; flex-shrink: 0; margin-top: 2px; letter-spacing: 0.5px; }
+  .card-headline { font-size: 10.5pt; font-weight: 700; color: var(--em-blue); line-height: 1.4; }
+
+  .card-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .pill      { display: inline-flex; align-items: center; font-size: 7.5pt; font-weight: 600; padding: 2px 8px; border-radius: 4px; letter-spacing: 0.2px; }
+  .pill-src  { background: var(--em-blue);     color: var(--em-yellow); }
+  .pill-date { background: var(--em-yellow);   color: var(--em-blue); }
+  .pill-pos  { background: var(--em-green-bg); color: var(--em-green); border: 1px solid #8ED4AE; font-weight: 700; }
+  .pill-neg  { background: var(--em-red-bg);   color: var(--em-red);   border: 1px solid #ECA9A9; font-weight: 700; }
+
+  .card-body   { font-size: 9.5pt; color: var(--em-text-mid); line-height: 1.65; margin-bottom: 12px; font-weight: 400; }
+  .card-body p + p { margin-top: 7px; }
+
+  .orig-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 8.5pt; font-weight: 700;
+    color: var(--em-blue); text-decoration: none;
+    background: var(--em-yellow); border: 2px solid var(--em-blue);
+    padding: 5px 13px; border-radius: 4px; margin-bottom: 10px;
+  }
+  .orig-link:hover { background: var(--em-yellow-lt); }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+  .tag  { font-size: 7pt; font-weight: 700; padding: 2px 8px; border-radius: 3px; background: rgba(36,59,127,0.07); color: var(--em-blue); border: 1px solid rgba(36,59,127,0.18); text-transform: uppercase; letter-spacing: 0.4px; }
+
+  .divider { border: none; border-top: 2px dashed var(--em-yellow); margin: 0; }
+  .no-news { padding: 32px; text-align: center; color: var(--em-text-lt); font-style: italic; background: var(--em-white); border-left: 5px solid var(--em-yellow); border-right: 1px solid var(--em-border); border-bottom: 1px solid var(--em-border); border-radius: 0 0 8px 8px; }
+
+  /* ── FOOTER ── */
+  .footer {
+    margin-top: 18px;
+    background: var(--em-blue);
+    border-radius: 8px;
+    padding: 13px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .footer-l { color: var(--em-yellow); font-size: 8.5pt; font-weight: 700; letter-spacing: 0.3px; display: flex; align-items: center; gap: 8px; }
+  .footer-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--em-yellow); flex-shrink: 0; }
+  .footer-r { color: rgba(255,255,255,0.45); font-size: 8pt; }
+
+  @media print { body { background: #fff; padding: 0; } .page { max-width: 100%; } }
+  @media (max-width: 620px) {
+    .exec-grid { grid-template-columns: 1fr; }
+    .header-top, .header-yellow { flex-direction: column; gap: 8px; text-align: center; }
+    .footer { flex-direction: column; gap: 6px; text-align: center; }
+    .card { padding: 14px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-top">
+      <div>
+        <div class="brand-name">Daily News Updates</div>
+        <div class="brand-sub">Solar &amp; Renewable Energy &nbsp;&#183;&nbsp; India</div>
+      </div>
+      <div class="header-meta">
+        <div class="meta-date">SUNDAY, 20 DECEMBER 2026</div>
+        <div class="meta-edition">Daily News Intelligence &nbsp;&#183;&nbsp; Coverage: Last 2 Days</div>
+      </div>
+    </div>
+    <div class="header-yellow">
+      <div class="hy-tagline">Solar &amp; Renewable Energy India &nbsp;|&nbsp; <em>Daily Market Intelligence</em></div>
+      <div class="hy-coverage">IPO / Stock Market &nbsp;&#183;&nbsp; Industry &nbsp;&#183;&nbsp; Policy &amp; Regulation &nbsp;&#183;&nbsp; Energy Storage</div>
+    </div>
+  </div>
+
+  <!-- EXEC SUMMARY -->
+  <div class="exec-wrap">
+    <div class="exec-label">&#9728; &nbsp;Executive Summary — Top Stories Today &nbsp;(13 articles)</div>
+    <div class="exec-grid">
+      <div class="exec-item"><strong>📈 Tata Power over Waaree, Premier Energies: Bernstein flags risks to solar stocks as ro…</strong>Tata Power over Waaree, Premier Energies: Bernstein flags risks to solar stocks as rooftop subsidy nears M  The Economic Times</div>
+      <div class="exec-item"><strong>📈 Premier Energies Partners with Heliene to Strengthen US Solar Manufacturing</strong>Premier Energies Partners with Heliene to Strengthen US Solar Manufacturing  Machine Maker</div>
+      <div class="exec-item"><strong>🏭 India sets new single-day record in rooftop solar adoption with over 32,000 household…</strong>India sets new single-day record in rooftop solar adoption with over 32,000 households going solar on Dec 17  News On AIR</div>
+      <div class="exec-item"><strong>🏭 ₹1 daytime solar vs ₹10 night power: Why battery storage is India’s next critical-min…</strong>₹1 daytime solar vs ₹10 night power: Why battery storage is India’s next critical-mineral choke point  Business Today</div>
+    </div>
+  </div>
+
+  <!-- SIGNALS BAR -->
+  <div class="signals">
+    <span class="sig-label">Market Signals</span>
+    <span class="chip chip-green">&#9650; BESS / Storage</span>
+    <span class="chip chip-green">&#9650; RE Financing</span>
+    <span class="chip chip-blue">&#9675; Policy &amp; Regulation</span>
+    <span class="chip chip-orange">&#9678; Rooftop / PM Surya Ghar</span>
+    <span class="chip chip-orange">&#9678; Green Hydrogen</span>
+  </div>
+
+  <!-- SECTION 1: IPO / STOCK -->
+  <div class="section">
+    <div class="section-hdr">
+      <span class="section-icon">📈</span>
+      <span class="section-title">Section 1 — IPO / Stock Market</span>
+      <span class="section-count">3 STORIES</span>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">01</span>
+        <div class="card-headline">Tata Power over Waaree, Premier Energies: Bernstein flags risks to solar stocks as rooftop subsidy nears M</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">The Economic Times</span>
+        <span class="pill pill-date">19 Dec 2026, 04:56 PM IST</span>
+        <span class="pill pill-neg">&#10006; Negative</span>
+      </div>
+      <div class="card-body"><p>This update relates to India&#x27;s rooftop solar segment — one of the fastest-growing areas of the clean energy market, serving households, businesses, and institutions.</p><p>Government schemes like PM Surya Ghar Muft Bijli Yojana and net metering regulations are enabling millions of Indians to generate their own clean electricity and reduce bills.</p><p>Rooftop solar reduces grid dependency for end-users and promotes distributed generation, playing a vital role alongside large-scale solar parks in India&#x27;s energy transition.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiogJBVV95cUxNeGpqYUZtUENVazRoZWNrcExmUGUwU3pzR2xIakMzTWxxMUZhaXAxODA5X0JvR0diQmJXWlUwd2lPcWQwQk1PQldRU1pQaXI2UnJJcWhwMlNCcDh1RlBYbFpOS2ZZcWxmTnUyX0hTdEg5T1dYOE1oVVVKV2lFNnZLWkFrWXBwbWtlSGFuV0ptd0hjclpkWGZDNFU0a1lkRVl1NnNuYWtQVG8zQnVHRmpNdU1sSXpYMjBkMXhJM0lFbURpbWYtTThLVjVLVHg0T1pUZF9mZDQtR2YtR09ZMDlVU0U2YmdQYUUwenNVYjZobjZkWVJOeXA5RWNpUnNsOXBxa3IzSERSRGZJck13OS1UQVlsMlFpZTlXQ1VycFNzNVBRZ9IBpwJBVV95cUxPaDM0Mjh5cXR3NjRfWFc1M2NVQm51LUpNWDQ5STBrLWNJWGdIZktzMFBnd0stQXZMNXcxTVlTQ08wdENWWDBGOG9zUVhzVkZXWlVmalIxYWZLclg3NVNKa2l6TC1VdWwzdEdHZ2JlSFRGQUIyV2VfRzVEb1pnN3dDTGMxZEp0X1Jfc3NZRVNmTUZuaEVVSDNJMmxDWW5Ub1FNbDJOS2w5V1JGdUVuWW5aZEdvbzgzNUV6SGNHWktDZEJvQVRzTDdDMXE1OHRWRXNsS2lqYm1nYzk1SG4yUlpBbUhMODhTUU5aZEhhYmJHUVU0M1lFNXRXd0hyd1dfZFN5TF9SS1lNWTZkU252bi1WUUpBSGxYbFZnZ3Q4MDVmak9qb2Z4Szk4?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Waaree Energies</span><span class="tag">Tata Power</span><span class="tag">Premier Energies</span><span class="tag">Rooftop Solar</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">02</span>
+        <div class="card-headline">Premier Energies Partners with Heliene to Strengthen US Solar Manufacturing</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Machine Maker</span>
+        <span class="pill pill-date">19 Dec 2026, 01:48 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Premier Energies is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVdnSUhSTVVLZURUYVNycjJKd0lsY2pSdW0zdDJ6LVZ3aVdPU2JCRkVWdDJlUVRNUFkyT0RPWWFRV19XcWt0ZVZmTm5VejRqNmktN2czNEM4WFJNenc3LUZ1V3dsU251RjdHRWM2OEZYc181OEZzV3hYSHNZZGozd0Q1NWlyZE1iNFo2WlRTVlhDX0JrRW5nRUVNMERsNUpBcnRiSGtEa29VREZ1UGc?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Premier Energies</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">03</span>
+        <div class="card-headline">Tata Power Expands Rural Solarisation Across 100 Villages</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Passionate In Marketing</span>
+        <span class="pill pill-date">18 Dec 2026, 06:08 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Tata Power has outlined expansion targets or strategic growth plans across India, reflecting its ambition to scale up in India&#x27;s fast-growing solar energy market.</p><p>Expansion announcements reveal management&#x27;s confidence in long-term project demand, domestic manufacturing opportunities, and the company&#x27;s ability to execute at scale.</p><p>India&#x27;s solar sector is attracting aggressive capacity expansion from established players and new entrants alike, supported by strong government policy tailwinds and rising demand.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMinwJBVV95cUxPNU9QSGM0ZjJWbGU2OGs4WW4wVTN6YkpXeFM5SkxVSExQcmJ1NUJUWTlQS1hYekZhaTdOWnV3WlRFNzBSOTVxaXl4MFZ6RE9OenV2QnpCbzlOY2dvWl9GbTA0OGlaNE5IeTRpSWMyZzFNMjQ2a2YxVGR5SnhQOU5NTmRmQWoyTUt4UjF4ZmFMSFdQVUdHN185SklVcm1JMmtMZjBvckJNR3RJOGxueWp6ZEJEdmRxeHZGNWJlM2s5dEZVWnU1UFptaTczc1NlbjFSdkI5MVQzOGZ6OEJhTG92QVctY2JZZnBSelFhT3B4czE4RDhRZjZCY1pPS2FyZENRZ3d0c3lrWG1HV2FuTEY2NzB3dFFlQTVldGNNMnVoTQ?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Tata Power</span><span class="tag">Solar</span></div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: INDUSTRY -->
+  <div class="section">
+    <div class="section-hdr">
+      <span class="section-icon">🏭</span>
+      <span class="section-title">Section 2 — Industry</span>
+      <span class="section-count">10 STORIES</span>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">04</span>
+        <div class="card-headline">India sets new single-day record in rooftop solar adoption with over 32,000 households going solar on Dec 17</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">News On AIR</span>
+        <span class="pill pill-date">20 Dec 2026, 02:56 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>This update relates to India&#x27;s rooftop solar segment — one of the fastest-growing areas of the clean energy market, serving households, businesses, and institutions.</p><p>Government schemes like PM Surya Ghar Muft Bijli Yojana and net metering regulations are enabling millions of Indians to generate their own clean electricity and reduce bills.</p><p>Rooftop solar reduces grid dependency for end-users and promotes distributed generation, playing a vital role alongside large-scale solar parks in India&#x27;s energy transition.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjJac1ZhaGVFTXlqYzRsSlpUYllia1A5R1oxV2RBbHZDV2hGOWc2aHlkRXRnT2dXVWx5V29JdXVYaDZwbjZ0T3VtZXptZjdpbWkwRDNKRXlKYU96dF84bzVDLUtNQWtmVUVXVEdfU0I0bUhuWW8zLXp6WU0yRkMxVW5yVHZJSzQ3QTEyTTQ1WXlCVk9qSTJtck0yNjk3ZUVUaVFVaUxhWUVkNXhpclhaaTNBNkN5aXhwLWFLR251YkMwUG5XeEtCYmVUMGdDUQ?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Rooftop Solar</span><span class="tag">REC</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">05</span>
+        <div class="card-headline">₹1 daytime solar vs ₹10 night power: Why battery storage is India’s next critical-mineral choke point</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Business Today</span>
+        <span class="pill pill-date">20 Dec 2026, 12:00 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>This news covers energy storage — a critical technology that allows solar and wind power to be dispatched beyond generation hours, enabling 24x7 clean power supply.</p><p>Battery Energy Storage Systems (BESS) are gaining rapid traction in India as costs decline and grid operators increasingly mandate storage in new renewable tenders.</p><p>India&#x27;s energy storage market is projected to grow significantly, driven by round-the-clock RE obligations and rising corporate demand for firm clean energy.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY19GUFBMWDN6ZWdEcVRCa0RiWm5yNGEwWkF4MTdlbWNNcndVcmY2TVktaFFDLVdsYjJjZUx0T3pHUUZyazZuT0JXNWZ4Q284Z2l4SVJZQlctRjdCbUpibHotM1pZU1R3SThQTDVvQm9qT3VuTkcxQWpzc3BXTldpbDZLN3Mzb2xsNnpYaWJYU05vNVJwaEdWU05tVEdzMUwzYzFVdkZncmxJcFYtTVZhWi1Fd1Q2Mktjc0tSUlNfbFhQcXA1a2dIY04zYmF6ejE5LUFJVEdUWEZOb2ZjUk5PLTdxT1RvVXhNdzFBMGRHcXRiQdIB9wFBVV95cUxQU1o2eVRHMnRfVzhRVWFTYXZiV0RiYlZmM0VHZVZDRVVFek9ka25ZenpfTW9mNHlKdG0wYm5KdHdMNDgyQmE3Nl9Oems1R1pZRUE4UFB5dEJJQ2ZFejZrWl94ajcxU0NhM3dQcFoxUWxoWE5nMFFaZFVRTlNmcTFvVm9sOWxLcm0tQUxTbnN5aWktOGllVGNWOU1OeEJzc19GMXB4ajB5eDI4ZFZjSi1YaEdmTk9DcUs1cUJXLVlZZVQxNGpkdV8wblBKcV80TGVPUk9ZeDFlQmxIMzRHM29NX0h2NmI0R2p0M3lCdm1qdzBQb3g4Yi1N?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Battery Storage</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">06</span>
+        <div class="card-headline">Inox Wind wins Rs 150 lakh order from NTPC Renewable Energy Limited</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">scanx.trade</span>
+        <span class="pill pill-date">20 Dec 2026, 11:50 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Inox Wind has secured a ₹150 lakh solar order, adding to its revenue backlog and reinforcing its position as a key player in India&#x27;s solar market.</p><p>Order wins of this nature strengthen Inox Wind&#x27;s manufacturing or EPC pipeline and signal rising demand from utilities, PSUs, or commercial &amp; industrial buyers.</p><p>A growing order book directly supports revenue visibility and investor confidence — it is one of the most-watched metrics for solar manufacturers and EPC companies.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQZGIxd1NucXM1TlVWYjFkOEdXTExzRzR5SWNYMExQVE1PVDRxVnUzeG9ZVFUwMDVLb09MRGVPRzN0THQyaE90aFFqeU9CNzBLUXRac0JZRTNZdU5lN0dBbnF1WWNYaXJpaGptU3NvS0N3cGwwTGlqd2h4ZXlUQkdsSHBUdnhPNU52WTFHeWlIWVgyWEE5cFFJbTBDN2gwNGlCVFo0TVBsUFE0YWVFWjlIN2Z4a1FTZHFmbXc?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">INOX Wind</span><span class="tag">Wind</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">07</span>
+        <div class="card-headline">Andhra Pradesh lags in realising its green energy potential: NITI data</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">The New Indian Express</span>
+        <span class="pill pill-date">20 Dec 2026, 09:56 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>Andhra Pradesh is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeW9rbjFyamtnTllJV1lHallrTkwtQWY4VFNxSG92bUt6TnFwdkg0VEpnSE1uZDZ3RlQ2bGJuVWEtdlZaYmtkbThabkl3T2RwMDZYYXlBZGpXNlg1OHB5OXdZOTlfbzRWTVR6WndGeERDa3FaWmVjMVRkVDlhN25JeGhqZ2lpYlFiNnNhZEczUjNKOHoxcnpvcXJCUUR4TzBibHRvRlMzMDBvc21YMVRmWW8wVURWV1dDemZhOUpyaTl0eVdpOFVXclJuMXRLOElfRWfSAd8BQVVfeXFMUC1janVWVUpJSnJ6Tkc3d1VnUTY2RU16MmNUeHV4SHFXUnRvTXN5bEVXYndWVVZvLUx2YWhrMGowTVA5R0tzWUZiMjRHMklrX1YydHhQSmJvUmwxTzNXX0pKX2lfemNmWGlRN1QwQVpKYnAzeHZaVUd3dTdRT3NuZ0FmSHZrR1FFOXpNejNMNWwzNTZMWW5lbzdZTVZVUlhxbGVMc1FYUDlSakFQdkRvRWpMd05nc2FrVDBmcEMxUmVHU3hhQzdWRzlyQi0zX2ktQ2Z5SXhrei1nWjl6bWN2aw?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">08</span>
+        <div class="card-headline">MNRE stops fresh PM Surya Ghar applications as one-crore target fills</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Decode Civils</span>
+        <span class="pill pill-date">20 Dec 2026, 07:00 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>This update relates to India&#x27;s rooftop solar segment — one of the fastest-growing areas of the clean energy market, serving households, businesses, and institutions.</p><p>Government schemes like PM Surya Ghar Muft Bijli Yojana and net metering regulations are enabling millions of Indians to generate their own clean electricity and reduce bills.</p><p>Rooftop solar reduces grid dependency for end-users and promotes distributed generation, playing a vital role alongside large-scale solar parks in India&#x27;s energy transition.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxObEV4RVdTRG8wMTlZc205WTFtbDJDS3N2dkNpaUVuOUVYUEVDRVRkUTRFajdheVFoMnVoSURYSzBnRU1qU21oSXpwdU9obnBIdzh2RTNKemVHTktjYWZtT1REWGN6QnVfcDg2N2h1X0E3V1M3MXlJckljVXRFOVlUSmpkaGstODlPZmtWaEhaUE5UNUgyZGJMOEJJUUg3eUhEQ1MtTGhZdk95akdZMHFtLW9US2xSeGFqWnJwT3VRZGVxS2ltSlF1OGRuWktNZWtXQUhZc19wclNyM0llcXRxdmpwaEVTQkp3UVBqTm9qMi1EUWRn?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">MNRE</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">09</span>
+        <div class="card-headline">India’s solar energy capacity expands over 64 times since 2014: Shripad Naik</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">News On AIR</span>
+        <span class="pill pill-date">20 Dec 2026, 04:52 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>News On AIR has outlined expansion targets or strategic growth plans across India, reflecting its ambition to scale up in India&#x27;s fast-growing solar energy market.</p><p>Expansion announcements reveal management&#x27;s confidence in long-term project demand, domestic manufacturing opportunities, and the company&#x27;s ability to execute at scale.</p><p>India&#x27;s solar sector is attracting aggressive capacity expansion from established players and new entrants alike, supported by strong government policy tailwinds and rising demand.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPNGludHBlNHlGQmpzVVJiY2J1OVVZVXhydEZKTlh0M3BjWVFmMXRfWHJwS1NraTlSM3FfOVcwV2RhcmpNTXJINGVZNzVNWU1fa3BSdFJIbnpZZGNVbmQ3TmhoZ21vdWQxT2M2RF8xSnc1a3VzX2VuSHdBcVpfTHNpRDFNdEdMa0V2M0JmQmdQdGwzYnhQT3RfRFAzTmo2S2VpMlE?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">10</span>
+        <div class="card-headline">MNRE clarifies ALMM List-II solar cell rules after December 31</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Solarbytes</span>
+        <span class="pill pill-date">19 Dec 2026, 11:32 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>A regulatory or policy development has been announced that could reshape investment flows, project approval timelines, or equipment sourcing in India&#x27;s solar sector.</p><p>Policy signals from MNRE, state energy departments, or CERC are critical inputs for developers planning capacity additions and for financiers structuring project debt.</p><p>India&#x27;s solar market is highly policy-sensitive — clarity and consistency in government regulation are essential for sustaining the pace of renewable capacity addition.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPWlhjUzRDM1NBNDdkRG40bkxVN2FISG1WV2MzOUJuZFpuU3ZySnZMdHNtZUZJVWlhaFJrRHdGY0NfdE01cFozR3hvbjVNMHhMSTFkX2NXbUhvZVBTcmpnajMyU2I5VFRmYmktVTYwMVM3b1N5RVVnNE5fOUhobzBkcnQxUS1seXl5ZGhUazB0Y1AybU1xN2V4LUR5RFc3MkVaRGVyWmFZb2ZaLTM4SnZERmtxSDA?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">MNRE</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">11</span>
+        <div class="card-headline">MNRE asks government solar buyers to consider BIS-marked DC cables</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Solarbytes</span>
+        <span class="pill pill-date">19 Dec 2026, 02:42 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>A regulatory or policy development has been announced that could reshape investment flows, project approval timelines, or equipment sourcing in India&#x27;s solar sector.</p><p>Policy signals from MNRE, state energy departments, or CERC are critical inputs for developers planning capacity additions and for financiers structuring project debt.</p><p>India&#x27;s solar market is highly policy-sensitive — clarity and consistency in government regulation are essential for sustaining the pace of renewable capacity addition.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWUtODI3VzNDb2tfdHlLOHdBZUhtZkZha19kdE5LbEd3anFocV91bjhkN3Y3QktwclRMdUNmUi1sdHZ5X3o0S196bXZoSmllMGpLQ3JqLW9KZmNPV0hPSkVnTWlxNkdYb1M5NG5nYXdGaVVjZVlMZ2w3ekNCLTZMSGJ5YjRya2xuSVVsNmdnZ3pNR2ZLLUVlbUlScE1YN0JvUzY5YU0zbk9OM3JOQXVicg?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">MNRE</span><span class="tag">Solar</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">12</span>
+        <div class="card-headline">CII Gujarat Hosts 3rd Renewable Energy Conference 2026 in Ahmedabad</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">Energetica India Magazine</span>
+        <span class="pill pill-date">19 Dec 2026, 02:04 PM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>CII Gujarat Hosts 3rd Renewable Energy Conference 2026 is involved in a new development in India&#x27;s solar and renewable energy sector, reflecting the dynamic commercial, regulatory, and investment activity across the industry.</p><p>India&#x27;s clean energy sector is seeing record activity in 2025–26, with new project announcements, manufacturing investments, and policy developments emerging regularly.</p><p>Stakeholders across the solar value chain — developers, manufacturers, financiers, and policymakers — are actively shaping India&#x27;s next phase of clean energy expansion.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEhDcTJMMkZNYldvVkVDYVgwVEN4RXZ1bk92WHBpREgzSjJxSDNkSjgxWWdpWTNfQWlrTGRKcjRwb29hUlM3aGNxSnkwTWNvUW9sMkZxX0JUWVlLX1hUVmtxXzNIUGNIM0sxQTlLZmpzQjFKUUFya0JSZFc5czJuZzI0eUttazAxRmV3V2pnNmZxMnR2SUVGSEY1TVFTTTdPTUQ2eGZUMmg?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Gujarat</span></div>
+    </div>
+    <hr class="divider">
+    <div class="card">
+      <div class="card-top">
+        <span class="card-num">13</span>
+        <div class="card-headline">&quot;Andhra Pradesh Will Be India&#x27;s Leading Green Hydrogen Partner&quot;: CM at Green Hydrogen Summit 2026, SRM AP</div>
+      </div>
+      <div class="card-meta">
+        <span class="pill pill-src">ANI News</span>
+        <span class="pill pill-date">19 Dec 2026, 10:09 AM IST</span>
+        <span class="pill pill-pos">&#10004; Positive</span>
+      </div>
+      <div class="card-body"><p>This development relates to green hydrogen — a clean fuel produced using renewable electricity — increasingly central to India&#x27;s industrial decarbonisation strategy.</p><p>India&#x27;s National Green Hydrogen Mission targets 5 MMTPA output by 2030, creating significant opportunities for electrolyser manufacturers and RE project developers.</p><p>Green hydrogen production requires large volumes of solar and wind power, making it a major demand driver for renewable energy in the decade ahead.</p></div>
+      <a class="orig-link" href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMzVVQUZBV1ppVVY2eTJzeWJSbzJhY0V4Z1oweTB1bHJ0T0l5cGJIVWtqSlhVQ2RRNlVrTndJNjNpZWhIN3ZKdWJWLWRCdFN1QlIyOG5PUGVXbWs0TTVxc0tyUVM3V1pVeDFPUWF4bjNMWjdsR3hDTTJ0UXVtdk1xay1FWVVnanJtY2dvZWxTSFBmWFFHb2pDNmtlcENjbTJRb3daRk9jMjItT1F3SWx2NW5kUXdBekI2SWxkb3hhX1NSN0J3Uk84WHlzNHkyLTlReEJWd1RFZC13M0F6UDhIWTl2QV9Yems?oc=5" target="_blank" rel="noopener noreferrer">&#128279; Read Original Article</a>
+      <div class="tags"><span class="tag">Green Hydrogen</span><span class="tag">Hydrogen</span></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-l">
+      <div class="footer-dot"></div>
+      Solar &amp; Renewable Energy India &nbsp;&#183;&nbsp; Daily News Intelligence &nbsp;&#183;&nbsp; Sunday, 20 December 2026
+    </div>
+    <div class="footer-r">Generated 03:08 PM IST &nbsp;&#183;&nbsp; Sources: Google News, Mercom India, PV Magazine &amp; others</div>
+  </div>
+
+</div>
+</body>
+</html>
